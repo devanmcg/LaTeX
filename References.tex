@@ -1,0 +1,45 @@
+\documentclass[11pt, 
+			english]
+		{scrartcl}
+\usepackage[margin=1in]{geometry}
+\renewcommand{\familydefault}{\sfdefault}
+	\usepackage{epigrafica}
+\raggedright
+\usepackage{hyperref}
+
+\hypersetup{pdftitle={References},
+ pdfauthor={Devan Allen McGranahan}}
+
+\makeatletter
+\@ifundefined{date}{}{\date{}}
+\AtBeginDocument{
+  \def\labelitemii{\(\circ\)}
+  \def\labelitemiii{\(\cdot\)}
+}
+
+\makeatother
+
+\begin{document}
+
+\subsection*{References}
+
+\begin{itemize}
+	\item[] Dr. Sam Fuhlendorf 
+	\item[] sam.fuhlendorf@okstate.edu
+	\item[] 405.747.4443
+\item[]
+	\item[] Dr. Jay Angerer
+	\item[] Jay.Angerer@usda.gov
+	\item[] 406.874.8222 
+\item[]
+	\item[] Dr. Carissa Wonkka
+	\item[] cwonkka@ufl.edu
+	\item[] 978.855.0515
+\item[]
+	\item[] Ryan Gauger
+	\item[] rgauger@tnc.org
+	\item[] 812.599.2562
+
+\end{itemize}
+
+\end{document}

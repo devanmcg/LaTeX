@@ -1,0 +1,98 @@
+\documentclass[
+		fontsize=10.8pt,
+		fromalign=right, 
+		foldmarks=off,  
+		backaddress=false,
+		paper=letter,
+	%	fromalign=locationright,
+		fromrule=aftername,
+		subject=beforeopening,  % Placement of subject
+		firstfoot=false]
+	{scrlttr2}
+	
+	\sffamily
+	
+	
+\usepackage{graphicx}
+\setlength{\parskip}{\medskipamount}
+
+\usepackage[document]{ragged2e}
+\RaggedRight
+
+
+%\usepackage[utf8]{inputenc}
+
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[autostyle=false, 
+			style=english]
+		{csquotes}
+\MakeOuterQuote{"}
+
+%\makeatletter
+%\@setplength{firstheadhpos}{6cm}
+%\@setplength{firstheadvpos}{10mm}
+%\makeatother
+
+
+\setkomavar{fromname}{Dr. Devan Allen McGranahan} % your name
+\setkomavar{fromaddress}{Livestock \& Range Research Station \\ USDA ARS \\ Miles City, Montana}
+\setkomavar{signature}{%\includegraphics{signature}
+	\\Devan Allen McGranahan, PhD\\ Research Rangeland Management Scientist\textemdash Ecologist}
+
+\makeatletter
+\setlength{\@tempskipa}{2cm}%
+\@addtoplength{toaddrheight}{\@tempskipa}
+\makeatother
+
+\makeatletter
+\@setplength{refvpos}{3.75cm}
+\makeatother
+
+\areaset{6.75in}{12in}
+
+\renewcommand{\raggedsignature}{\raggedright} % make the signature ragged right
+
+\setkomavar{subject}	{Full Professor, Extension Specialist, and Endowed Chair in Rangeland Ecology} 
+
+\begin{document}
+	\begin{letter}{{.}}
+		
+\opening{Dear Sir or Madam,} 
+		
+ Please accept my enthusiastic application for the Full Professor, Extension Specialist, and Endowed Chair in Rangeland Ecology at the University of Arizona.
+My career has focused on applied research in working rangeland landscapes. 
+I have a unique combination of research experience and familiarity with stakeholder engagement in the context of public grazingland to bring a novel perspective to rangeland Extension in Arizona. 
+I am currently a rangeland research ecologist with the USDA Agricultural Research Service in Miles City, Montana. 
+My research is powered by stakeholders, although ARS struggles to return findings to our customers without an in-house Extension component. 
+Prior to ARS, I was an Associate Professor of Range Science at North Dakota State University, with a 65\% research appointment with the North Dakota Agricultural Experiment Station. 
+This background is unique among my ARS colleagues, giving me a broad understanding of the dynamics between stakeholders, researchers, and the Extension professionals that seek to integrate the two.  
+ 
+ I seek a research-based, stakeholder-driven career drawing upon my experience and training in range science to develop climate-adaptive, resilient management strategies for working landscapes. 
+  My principal qualifications include the following: 
+\begin{itemize}
+%	\item \emph{Success as a productive research collaborator.} 
+%	My research aims to enhance sustainable grazing and livestock production in the US Great Plains and Africa. 
+%	I maintain multiple-PI collaborations across campuses, multiple agencies, states, and even continents. 
+	\item \emph{Demonstrated ability to communicate research results.} 
+	I have contributed to $>$ 75 peer-reviewed papers, over 30 as senior author. 
+	I  have delivered findings to stakeholders via Cooperative Extension and the Joint Fire Science Program. 
+	\item \emph{Innovative approaches to data workflows.}
+	I have developed several open-source data collection systems and am highly skilled at open-source software systems such as the \textbf{R} statistical environment. 
+I am proficient at accessing and processing freely-available remotely-sensed data and applying them to comprehensive ecosystem monitoring. 
+	\item \emph{Success in securing extra-mural funding.} 
+	I have contributed to securing over \$2.5 million in research funding, including from several federal agencies.
+	\item \emph{International \& national recognition.} 
+	I was awarded a Fulbright Faculty Teaching/Research Scholarship to South Africa and recently presented an invited keynote there. I serve as AE for \emph{Plant Ecology} and \emph{Ecological Applications}, and earned early career awards from the Society for Range Management and the Association for Fire Ecology.
+\end{itemize}
+
+From high meadows to deserts, ranchers and their communities face a suite of socio-ecological challenges as they seek to contribute to a sustainable, secure food system. 
+I look forward to pursuing and extending empirical research on rangeland dynamics along with colleagues at the 
+University of Arizona and other folks charged with managing Arizona's unique natural resources. 
+I appreciate your attention and look forward to speaking with you soon.
+		
+\closing{Sincerely,} %eg. Regards
+		
+	\end{letter}
+\end{document}
