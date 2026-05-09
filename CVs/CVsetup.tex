@@ -1,0 +1,80 @@
+\usepackage{booktabs}
+\usepackage{longtable}
+
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\usepackage[verbose,
+			tmargin=2.1cm,
+			bmargin=2.1cm,
+			lmargin=2.0cm,
+			rmargin=2.0cm]
+	{geometry}
+%\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+\setlength{\parskip}{\medskipamount}
+\setlength{\parindent}{0pt}
+\usepackage{amssymb}
+\usepackage{multicol}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage[unicode=true,
+		 	bookmarks=true,
+		 	bookmarksnumbered=false,
+		 	bookmarksopen=false,
+		 	breaklinks=false,
+		 	pdfborder={0 0 0},
+		 	backref=false,
+		 	colorlinks=true,
+		 	urlcolor = blue, 
+		 	linkcolor=blue, 
+		 	citecolor = blue,
+		 	anchorcolor = blue]
+	 {hyperref}
+
+
+
+
+
+\makeatletter
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% LyX specific LaTeX commands.
+\newcommand{\noun}[1]{\textsc{#1}}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Textclass specific LaTeX commands.
+\newenvironment{lyxlist}[1]
+{\begin{list}{}
+{\settowidth{\labelwidth}{#1}
+ \setlength{\leftmargin}{\labelwidth}
+ \addtolength{\leftmargin}{\labelsep}
+ \renewcommand{\makelabel}[1]{##1\hfil}}}
+{\end{list}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\frenchspacing
+\usepackage{amsmath}
+%\newcommand{\bullet}{\raisebox{.3ex}{\tiny$\; \bullet \;$}}
+\renewcommand{\arraystretch}{1.25}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\lhead{ }
+\chead{\textit{Devan Allen McGranahan $\cdot$ Curriculum Vitae}}
+\rhead{ }
+\usepackage{mathpazo}
+\usepackage{soul}
+
+% Adjust indentation of headings
+\usepackage{titlesec}
+\titleformat{\section}
+{\normalfont\large\bfseries}{\thesection}{0em}{}
+\titleformat{\subsection}
+{\normalfont\normalsize\bfseries}{\thesubsection}{0em}{}
+\titleformat{\subsubsection}
+{\normalfont\normalsize\bfseries}{\thesubsubsection}{0em}{}
+\titlespacing*{\subsubsection}
+{20pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+
+
+
+\makeatother
