@@ -19,23 +19,24 @@
 \newcommand{\contactsep}{\enspace\textbullet\enspace}
 
 % Set colors 
-% Define custom colors
-\usepackage[svgnames]{xcolor} 
-% \definecolor{accent}{HTML}{8A3B12}
-\definecolor{BisonGreen}{RGB}{0,102,51}
-\definecolor{BisonYellow}{RGB}{255,204,0}
-\titleformat{\section}{\large\bfseries\color{BisonGreen}}{}{0pt}{}[\vspace{-3pt}\color{BisonGreen}\titlerule]
+	% Define custom colors
+	\usepackage[svgnames]{xcolor} 
+	\definecolor{accent}{HTML}{8A3B12}
+	\definecolor{BisonGreen}{RGB}{0,102,51}
+	\definecolor{BisonYellow}{RGB}{255,204,0}
+	% Assign colors
+	\titleformat{\section}{\large\bfseries\color{BisonGreen}}{}{0pt}{}[\vspace{-3pt}\color{BisonGreen}\titlerule]
 
 % custom lists
-% Education section
-\newcommand{\degree}[3]{\textbf{#1} {#2} \textit{(#3)}\\[-2pt]}
-\newlist{education}{itemize}{1}
-\setlist[education]{label*=}
-
-\makeatletter
-\newcommand\editem[1]{%
-	\item\degree}
-\makeatother
+	% Education section
+	\newcommand{\degree}[3]{\textbf{#1} {#2} \textit{(#3)}\\[-2pt]}
+	\newlist{education}{itemize}{1}
+	\setlist[education]{label*=}
+	
+	\makeatletter
+	\newcommand\editem[1]{%
+		\item\degree}
+	\makeatother
 %%
 
 % Fonts
