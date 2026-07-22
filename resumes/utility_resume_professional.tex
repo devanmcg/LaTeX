@@ -27,12 +27,12 @@
 
 \makeatletter
 \newcommand\editem[1][]{%
-	\if\relax\detokenize{#1}\relax
-\item\degree\relax
-	\else
+%	\if\relax\detokenize{#1}\relax
+%\item\degree\relax
+%	\else
 	\protected@edef\relax%\@currentlabel{ }%
 	\item\degree\relax
-	\fi 
+%	\fi 
 }
 \makeatother
 \begin{document}
