@@ -27,10 +27,10 @@
 
 \makeatletter
 \newcommand\editem[1][]{%
-	\if\relax\detokenize{}\relax
+	\if\relax\detokenize{#1}\relax
 \item\degree\relax
 	\else
-	\protected@edef\relax \@currentlabel{ }%
+	\protected@edef\relax%\@currentlabel{ }%
 	\item\degree\relax
 	\fi 
 }
