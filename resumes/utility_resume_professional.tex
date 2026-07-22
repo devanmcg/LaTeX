@@ -21,7 +21,7 @@
 \newcommand{\contactsep}{\enspace\textbullet\enspace}
 
 % custom lists
-\newcommand{\degree}[3]{\textbf{#1}\hfill{#2}\hfill\textit{(#2)}\\[-0pt]}
+\newcommand{\degree}[3]{\textbf{#1}\hfill{#2}\hfill\textit{(#3)}\\[-2pt]}
 \newlist{education}{enumerate}{1}
 \setlist[education]{label*=}
 
@@ -29,9 +29,9 @@
 \newcommand\editem[1][]{%
 	\if\relax\detokenize{#1}\relax
 	\item\degree\relax
-	\else
-	\protected@edef\@currentlabel{ }%
-	\item\degree
+%	\else
+%	\protected@edef\@currentlabel{ }%
+%	\item\degree
 	\fi}
 \makeatother
 \begin{document}
