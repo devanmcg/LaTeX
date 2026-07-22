@@ -26,10 +26,10 @@
 \setlist[education]{label*=}
 
 \makeatletter
-\newcommand\editem[1]{%
-	\if\relax\detokenize{#1}\relax
-	\item\degree\relax
-	\else
+\newcommand\editem[1][]{%
+%	\if\relax\detokenize{#1}\relax
+%	\item\degree\relax
+%	\else
 	\protected@edef\relax %\@currentlabel{ }%
 	%\item\degree
 	\fi}
