@@ -1,0 +1,45 @@
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{ragged2e}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.4pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\newcommand{\role}[2]{\textbf{#1}\hfill\textit{#2}\\[-2pt]}
+\newcommand{\contactsep}{\enspace\textbullet\enspace}
+
+% Set colors 
+% Define custom colors
+\usepackage[svgnames]{xcolor} 
+% \definecolor{accent}{HTML}{8A3B12}
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
+\titleformat{\section}{\large\bfseries\color{BisonGreen}}{}{0pt}{}[\vspace{-3pt}\color{BisonGreen}\titlerule]
+
+% custom lists
+% Education section
+\newcommand{\degree}[3]{\textbf{#1} {#2} \textit{(#3)}\\[-2pt]}
+\newlist{education}{itemize}{1}
+\setlist[education]{label*=}
+
+\makeatletter
+\newcommand\editem[1]{%
+	\item\degree}
+\makeatother
+%%
+
+% Fonts
+\usepackage[scaled]{helvet}
+%\usepackage{epigrafica}
+\renewcommand\familydefault{\sfdefault}
+%%
