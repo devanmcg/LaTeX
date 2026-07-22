@@ -21,15 +21,17 @@
 \newcommand{\contactsep}{\enspace\textbullet\enspace}
 
 % custom lists
+\newcommand{\degree}[3]{\textbf{#1}\hfill{#2}\hfill\textit{(#2)}\\[-0pt]}
 \newlist{education}{enumerate}{1}
 \setlist[education]{label*=}
+
 \makeatletter
-\newcommand\degree[1][]{%
+\newcommand\editem[1][]{%
 	\if\relax\detokenize{#1}\relax
-	\item\relax
+	\item\degree\relax
 	\else
-	\protected@edef\@currentlabel{RQ#1}%
-	\item[RQ#1:~]
+	\protected@edef\@currentlabel{ }%
+	\item\degree
 	\fi}
 \makeatother
 \begin{document}
@@ -107,9 +109,8 @@ Leadership roles with the Tallgrass Prairie \& Oak Savanna Fire Science Consorti
 
 \section*{Education}
 \begin{education}
-\degree \textbf{Ph.D., Ecology \& Evolutionary Biology} --- Iowa State University ()
-\degree \textbf{M.S., Sustainable Agriculture \& Animal Ecology} --- Iowa State University 
-\degree \textbf{B.A., Biology} --- Grinnell College
+\editem \degree{Ph.D., Ecology \& Evolutionary Biology}{Iowa State University}{2011} 
+
 \end{education}
 
 \end{document}
