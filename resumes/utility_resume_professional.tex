@@ -19,6 +19,19 @@
 \titlespacing*{\section}{0pt}{7pt}{4pt}
 \newcommand{\role}[2]{\textbf{#1}\hfill\textit{#2}\\[-2pt]}
 \newcommand{\contactsep}{\enspace\textbullet\enspace}
+
+% custom lists
+\newlist{education}{enumerate}{1}
+\setlist[education]{label*=RQ\arabic*:~,ref=RQ\arabic*}
+\makeatletter
+\newcommand\degree[1][]{%
+	\if\relax\detokenize{#1}\relax
+	\item\relax
+	\else
+	\protected@edef\@currentlabel{RQ#1}%
+	\item[RQ#1:~]
+	\fi}
+\makeatother
 \begin{document}
 
 \begin{center}
@@ -93,8 +106,10 @@ Faller A (FAL-A) & Firing Boss (Trainee) &
 Leadership roles with the Tallgrass Prairie \& Oak Savanna Fire Science Consortium; reviewer for NSF, USDA, and numerous scientific journals; editorial service for leading ecology and rangeland journals.
 
 \section*{Education}
-\textbf{Ph.D., Ecology \& Evolutionary Biology} --- Iowa State University \quad
+\begin{itemize}
+\item \textbf{Ph.D., Ecology \& Evolutionary Biology} --- Iowa State University ()
 \textbf{M.S., Sustainable Agriculture \& Animal Ecology} --- Iowa State University \quad
 \textbf{B.A., Biology} --- Grinnell College
+\end{itemize}
 
 \end{document}
