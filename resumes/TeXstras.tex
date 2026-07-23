@@ -36,13 +36,22 @@
 				\addtolength{\leftmargin}{\labelsep}
 				\renewcommand{\makelabel}[1]{##1\hfil}}}
 		{\end{list}}
+	% Awards section
+	\newcommand{\award}[3]{\textbf{#1}, {#2} \hfill \textit{#3}\\[-2pt]}
+	\newlist{awards}{itemize}{1}
+	\setlist[awards]{label*=}
+	
+	\makeatletter
+	\newcommand\Item[1]{%
+		\item\award}
+	\makeatother
 	% Education section
 	\newcommand{\degree}[3]{\textbf{#1} {#2} \hfill \textit{#3}\\[-2pt]}
 	\newlist{education}{itemize}{1}
 	\setlist[education]{label*=}
 	
 	\makeatletter
-	\newcommand\editem[1]{%
+	\newcommand\Item[1]{%
 		\item\degree}
 	\makeatother
 %%
