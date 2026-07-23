@@ -28,6 +28,14 @@
 	\titleformat{\section}{\large\bfseries\color{BisonGreen}}{}{0pt}{}[\vspace{-3pt}\color{BisonGreen}\titlerule]
 
 % custom lists
+	% The former 'lyxlist'
+	\newenvironment{CVlist}[1]
+	{\begin{list}{}
+			{\settowidth{\labelwidth}{#1}
+				\setlength{\leftmargin}{\labelwidth}
+				\addtolength{\leftmargin}{\labelsep}
+				\renewcommand{\makelabel}[1]{##1\hfil}}}
+		{\end{list}}
 	% Education section
 	\newcommand{\degree}[3]{\textbf{#1} {#2} \hfill \textit{#3}\\[-2pt]}
 	\newlist{education}{itemize}{1}
