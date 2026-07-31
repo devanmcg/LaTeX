@@ -1,0 +1,170 @@
+\documentclass[11pt,letterpaper]{article}
+
+%% TeXstras
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{ragged2e}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.4pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\newcommand{\role}[2]{\textbf{#1}\hfill\textit{#2}\\[-2pt]}
+\newcommand{\contactsep}{\enspace\textbullet\enspace}
+
+% Set colors 
+% Define custom colors
+\usepackage[svgnames]{xcolor} 
+\definecolor{accent}{HTML}{8A3B12}
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
+% Assign colors
+\titleformat{\section}{\large\bfseries\color{BisonGreen}}{}{0pt}{}[\vspace{-3pt}\color{BisonGreen}\titlerule]
+
+% custom lists
+% The former 'lyxlist'
+\newenvironment{CVlist}[1]
+{\begin{list}{}
+		{\settowidth{\labelwidth}{#1}
+			\setlength{\leftmargin}{\labelwidth}
+			\addtolength{\leftmargin}{\labelsep}
+			\renewcommand{\makelabel}[1]{##1\hfil}}}
+	{\end{list}}
+% Awards section
+\newcommand{\award}[3]{\textbf{#1} {#2} \hfill \textit{#3}\\[-2pt]}
+\newlist{awards}{itemize}{1}
+\setlist[awards]{label*=}
+
+\makeatletter
+\newcommand\AwItem[1]{%
+	\item\award}
+\makeatother
+% Education section
+\newcommand{\degree}[3]{\textbf{#1} {#2} \hfill \textit{#3}\\[-2pt]}
+\newlist{education}{itemize}{1}
+\setlist[education]{label*=}
+
+\makeatletter
+\newcommand\EdItem[1]{%
+	\item\degree}
+\makeatother
+%%
+
+% Fonts
+\usepackage[scaled]{helvet}
+%\usepackage{epigrafica}
+\renewcommand\familydefault{\sfdefault}
+%%
+
+
+\begin{document}
+
+\begin{center}
+{\LARGE\textsc{Devan Allen McGranahan}, Ph.D.}\\[2pt]
+{\normalsize\bfseries Research Ecology \textbar\ Fire Ecology \textbar\ Landscape Science \textbar\ Conservation Biology}\\[3pt]
+{\small Miles City, MT \contactsep 515-708-5148 \contactsep \href{mailto:devan.mcgranahan@gmail.com}{devan.mcgranahan@gmail.com}}
+\end{center}
+
+\section*{Executive Profile}
+\begin{quotation}
+Research ecologist with 15+ years of experience leading independent ecological research on fire-dependent ecosystems, landscape ecology, conservation biology, and rangeland resilience. Federal scientist with USDA Agricultural Research Service experience, more than \$2.6 million in competitive funding, 80+ peer-reviewed publications, and a record of translating ecological science into management applications. Expertise includes study design, quantitative analysis in R, remote sensing, GIS, interdisciplinary collaboration, mentoring, scientific communication, and publication of high-impact research supporting natural resource conservation and ecosystem management.
+\end{quotation}
+
+\section*{Core Competencies}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X@{}}
+Research Design & Landscape Ecology & Fire Ecology  \\
+Prescribed Fire & Quantitative Analysis (R) & Remote Sensing \& GIS \\
+Geospatial Analysis & Landscape Resilience & Project \& Program Management \\
+Scientific Communication & Interdisciplinary Collaboration & Data Management \\
+Grant Development & Peer-reviewed Publications & Mentorship 
+\end{tabularx}
+
+\RaggedRight 
+
+\section*{Professional Experience}
+\role{USDA Agricultural Research Service --- Research Ecologist}{2021--2026}
+\begin{itemize}
+\item Led independent ecological research programs investigating fire-dependent ecosystems, vegetation dynamics, landscape resilience, and conservation science for the USDA Agricultural Research Service, from concept through publication.
+\item Directed multidisciplinary teams studying wildfire behavior, fire effects, fuels management, prescribed fire, and ecosystem resilience.
+\item Designed and directed hypothesis-driven ecological studies using experimental design, field sampling, GIS, remote sensing, and quantitative analyses in R to address fundamental and applied conservation questions.
+\item Managed project schedules, research priorities, budgets, deliverables, and collaborations across multiple partner organizations.
+\item Managed full-time permanent and seasonal Federal employees.
+\item Presented technical recommendations to scientific, agency, and stakeholder audiences through conferences, workshops, and invited presentations.
+\item Published extensively in peer-reviewed journals and translated research findings into management recommendations through agency reports, invited presentations, webinars, and interdisciplinary collaborations.
+\end{itemize}
+
+\role{North Dakota State University --- Associate/Assistant Professor}{2014--2021}
+\begin{itemize}
+\item Built an internationally recognized research program that secured competitive funding, mentored graduate students, established collaborations across federal agencies and universities, and advanced ecological understanding of fire-dependent ecosystems.
+\item Received numerous competitive funding awards from federal, state, and institutional sources.
+\item Led concurrent research initiatives requiring strategic planning, staffing, budgeting, and performance management.
+\item Supervised graduate students, research staff, and interdisciplinary collaborators.
+\item Built partnerships with universities, federal agencies, nonprofits, and private stakeholders.
+\item Authored the textbook \textit{Ecology of Fire-Dependent Ecosystems}.
+\item Developed open-source, DIY wildland fire monitoring applications.
+\end{itemize}
+
+\role{University of KwaZulu-Natal (South Africa) --- Fulbright Scholar}{2013--2014}
+\begin{itemize}
+\item Conducted international research on fire ecology and ecosystem resilience.
+\item Collaborated with international scientists on wildfire management and prescribed fire strategies.
+\end{itemize}
+
+\section*{Selected Research Strengths}
+
+\begin{itemize}
+\item Independent research leadership from project conception through publication.
+\item Expertise in conservation biology, landscape ecology, fire ecology, vegetation dynamics, and ecosystem resilience.
+\item Advanced quantitative analysis using R, GIS, remote sensing, and spatial data.
+\item Extensive collaboration with federal agencies, universities, and interdisciplinary research teams.
+\item Successful competitive grant development, student mentorship, and scientific communication.
+\end{itemize}
+\begin{itemize}
+\item Conducted ecological research spanning fire ecology, vegetation dynamics, wildlife habitat, ecosystem resilience, and conservation management.
+\item Applied remote sensing, GIS, field monitoring, and statistical modeling to evaluate ecological patterns across landscapes.
+\item Supported collaborative decision-making among federal agencies, researchers, land managers, and external stakeholders.
+\item Communicated ecological research through high-impact publications, technical reports, invited seminars, conference presentations, and collaborations with scientists, land managers, and conservation practitioners.
+\end{itemize}
+
+\section*{Leadership Highlights}
+\begin{itemize}
+\item 15+ years of wildfire science leadership; \$2.6M+ in competitive research funding secured.
+\item 80+ peer-reviewed publications and invited keynote presentations.
+\item Author of \textit{Ecology of Fire-Dependent Ecosystems}; internationally recognized expert in wildfire ecology and prescribed fire.
+\end{itemize}
+
+\section*{NWCG Qualifications}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X@{}}
+Firefighter Type 1 (FFT1) & Fire Effects Monitor (FEMO) & Resource Advisor (REAF) \\
+Faller A (FAL-A) & Firing Boss (Trainee) &
+\end{tabularx}
+
+\section*{Professional Service}
+Leadership roles with the Tallgrass Prairie \& Oak Savanna Fire Science Consortium; Grant proposal reviewer for NSF, USDA, and funding organizations in Netherlands and UK; peer reviews for over 100 scientific journals; editorial service for leading ecology and rangeland journals.
+
+\section*{Awards}
+\begin{awards}
+	\AwItem \award{Early Career Award}{Association for Fire Ecology}{2021} 
+	\AwItem \award{Outstanding Young Range Professional}{Society for Range Management}{2021}
+	\AwItem \award{\href{https://youtu.be/lsDg8zk1x7U?si=1IWsBJS_0CZbfnL3}{Best Oral Presentation}}{Grassland Society of Southern Africa}{2020}
+	\AwItem \award{Fulbright Teaching/Research Fellowship}{}{2013}
+	\AwItem \award{Thomas J. Watson Fellowship}{}{2004}
+\end{awards}
+
+\section*{Education}
+\begin{education}
+\EdItem \degree{PhD, Ecology \& Evolutionary Biology}{Iowa State University}{2011} 
+\EdItem \degree{MSc, Sustainable Agriculture and Animal Ecology}{Iowa State University}{2008}
+\EdItem \degree{BA, Biology}{Grinnell College}{2004}
+\end{education}
+
+\end{document}
