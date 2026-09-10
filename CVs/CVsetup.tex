@@ -56,14 +56,16 @@
 %\newcommand{\bullet}{\raisebox{.3ex}{\tiny$\; \bullet \;$}}
 \renewcommand{\arraystretch}{1.25}
 \usepackage{fancyhdr}
-\pagestyle{fancy}
+\pagestyle{fancy}{%
+	\fancyhf{} % clear all header and footer fields
+	\fancyfoot[C]{\sffamily\fontsize{9pt}{9pt}\selectfont\thepage} % except the center
+	\renewcommand{\footrulewidth}{0pt}}
 
 \cfoot{ }
 \renewcommand{\footrulewidth}{0pt}
 \lhead{ }
 \chead{\textit{Devan Allen McGranahan $\cdot$ Curriculum Vitae}}
 \rhead{ }
-
 
 %\usepackage{mathpazo}
 %\usepackage{soul}
