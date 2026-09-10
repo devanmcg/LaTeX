@@ -57,7 +57,9 @@
 \renewcommand{\arraystretch}{1.25}
 \usepackage{fancyhdr}
 \pagestyle{fancy}{%
-	\cfoot{BLAHH}
+	\fancyhf{} % clear all header and footer fields
+	\fancyfoot[C]{\sffamily\fontsize{9pt}{9pt}\selectfont\thepage} % except the center
+	\renewcommand{\footrulewidth}{0pt}
 	\chead{\textit{Devan Allen McGranahan $\cdot$ Curriculum Vitae}} 
 	}
 
