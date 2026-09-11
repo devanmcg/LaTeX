@@ -1,0 +1,59 @@
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\usepackage[letterpaper]{geometry}
+\geometry{verbose,
+		tmargin=0.6in,
+		bmargin=0.6in,
+		lmargin=0.75in,
+		rmargin=0.75in}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+\setlength{\parskip}{\medskipamount}
+\setlength{\parindent}{0pt}
+\usepackage{amssymb}
+\usepackage{multicol}
+\usepackage{caption}
+\usepackage[unicode=true,
+			 bookmarks=true,
+			 bookmarksnumbered=false,
+			 bookmarksopen=false,
+			 breaklinks=true,
+			 pdfborder={0 0 0},
+			 backref=false,
+			 colorlinks=true,
+			 linkcolor = blue,
+			 urlcolor  = blue,
+			 citecolor = blue,
+			 anchorcolor = blue]
+	 {hyperref}
+
+\makeatletter
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% LyX specific LaTeX commands.
+\newcommand{\noun}[1]{\textsc{#1}}
+%% Because html converters don't know tabularnewline
+\providecommand{\tabularnewline}{\\}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Textclass specific LaTeX commands.
+\newenvironment{lyxlist}[1]
+{\begin{list}{}
+{\settowidth{\labelwidth}{#1}
+ \setlength{\leftmargin}{\labelwidth}
+ \addtolength{\leftmargin}{\labelsep}
+ \renewcommand{\makelabel}[1]{##1\hfil}}}
+{\end{list}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\frenchspacing
+\usepackage{amsmath}
+\newcommand{\tb}{\raisebox{.3ex}{\tiny$\; \bullet \;${  }}}
+\renewcommand{\arraystretch}{1.25}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\lhead{ }
+\chead{\textit{Devan Allen McGranahan \tb Curriculum Vitae}}
+\usepackage{mathpazo}
+\usepackage{soul}
+
+\makeatother

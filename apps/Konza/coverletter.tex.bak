@@ -1,0 +1,59 @@
+\documentclass[parskip=half, 
+			   fontsize=12pt,
+			   paper=a4]				
+{scrartcl}
+\input{../AppSetupOptions} % contains scrletter
+
+\begin{document}
+	\begin{letter}{Search Committee \& Chair \\ Associate Professor \& Director of KPBS }
+\setlength{\parindent}{10pt}
+
+\opening{To whom it might concern:}  
+		
+I write with enthusiasm to be considered for the open position in the Division of Biology for the Director of the Konza Prairie Biological Station, at the rank of Associate Professor. 
+After five years in Federal service, I seek a new opportunity to bring greater collaboration, teaching \& student mentorship, and the vibrancy of campus culture back into my professional life.
+
+With 15+ years of international experience leading collaborative projects focused on the ecology and management of open ecosystems in both academic and Federal research positions, I believe I am in an ideal career position to expand the scale of my impact as a member of the K State Division of Biology and Director of the world-class KPBS. 
+Konza has shaped my career literally from my first semester as an undergraduate biology major assigned to read OJ Reichman's \emph{Konza Prairie}, through seminal work on prairie ecology and the interactive role of fire and grazing, to ongoing research on the impacts of woody encroachment and global environmental change on open ecosystems. 
+
+My primary qualifications include:   
+
+\begin{itemize} 
+	\item \emph{Mid-career status with academic and research experience.} 10 years experience in academic positions, culminating in Associate Professor with tenure; additional 5+ years as Research Ecologist with the USDA Agricultural Research Service focused on fire and grazing ecology in the US Great Plains.
+	\item \emph{Proven ability to publish research findings.} I have contributed to nearly 90 peer-reviewed publications, 45 as senior author, in both basic and applied contexts. 
+	\item \emph{Proven ability to secure extramural funding and manage budgets.} I have contributed to successfully-funded grant proposals summing to over \$2.6 million and have personally led several projects with external funding, including from USDA-NIFA and NSF. 
+	\item \emph{Experience with collaborative lab leadership, mentorship, training.} I have mentored several undergraduate and post-graduate researchers throughout my career, managing funding and other resources at the lab level.
+	As a Fulbright scholar in South Africa, I co-mentored two first-generation university students on their post-graduate projects and helped them get their work published.
+	As a USDA scientist, I managed a lab with internal and external funding, technical staff, and seasonal interns.
+	\item \emph{Experience with diverse stakeholders.} Through my research appointment with the North Dakota Agricultural Experiment Station, I have experience working with applied scientists and am familiar with the operation of satellite research stations and their relationships with main campus. I have partnered with The Nature Conservancy, the Great Plains Fire Science Exchange based at Kansas State, and have experience interacting with managers and producers through field days, focus groups, and non-technical media. 
+\end{itemize}
+
+Additional qualifications relevant to the position include:
+
+\begin{itemize}
+	\item \emph{Novel contributions to teaching grassland science and the ecology of disturbance.} I am the lead author of a textbook, ``The Ecology of Fire-Dependent Ecosystems,'' based on courses I have developed. 
+	I have developed several other undergraduate and graduate-level courses on plant ecology and ecological analysis with the R statistical environment. 
+	I am a founding member of the instructional cadre for the Hands-On Fire Science Workshop,  an ongoing, 5-year collaboration between The Nature Conservancy and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium. 
+	\item \emph{Experience with student mentorship and training, including Rx fire.} 
+		I have led graduate and undergraduate student crews as a burn boss, providing hands-on Rx fire experience and training.
+		At Sewanee, I mentored undergraduate research that culminated in presentations at the Society for Range Management annual meeting.
+	At NDSU, I graduated 1 PhD student and MS students and developed coursework enabling students to use R in their thesis work. 
+	\item \emph{International relationships to ensure connection with grasslands worldwide.} A former Fulbright Teaching/Research Fellow, I maintain active collaborations in South Africa and remain involved with the Grassland Society of Southern Africa\textemdash I presented a keynote address to the 2024 annual meeting and have been an author and associate editor for the \emph{African Journal of Range \& Forage Science}. 
+	I have chaired the SRM International Affairs Committee and am currently collaborating with scholars from Spain, Uruguay, South Africa, and the US on a review paper on grassland ecology.
+	\item \emph{Familiarity with ``next generation'' analytical tools.} Ecologists are increasingly applying a new generation of high-resolution remotely-sensed data, often integrated with complex statistical and/or machine learning models, including Biology faculty at Kansas State. 
+	Having used several remotely-sensed products to conduct regional and sub-continental analyses, I understand both the utility and limitations of these tools and can facilitate their integration into research built around---but expanding beyond---the field station.
+\end{itemize} 
+
+My experience and perspective will provide a unique and beneficial contribution to collaborators throughout the Konza community and the broader K State Division of Biology.
+Communities throughout Kansas, the Great Plains, and around the world demand the highest-quality science to ensure sustainable management of grasslands, and I am committed to facilitating high-impact contributions to these challenges as Director of Konza, a position I regard as the pinnacle of my career as a Midwest-born grassland scientist. 
+I appreciate your consideration of my application. 
+
+%\vspace{-1.7cm} 		
+\closing{ } %eg. Regards
+%\cc{another dude}
+\vspace{-5cm} 
+\end{letter}
+
+
+
+\end{document}

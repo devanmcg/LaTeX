@@ -1,0 +1,9 @@
+\subsection{Peer-reviewed papers}
+
+\input{../CVsections/publications/papers}
+
+\subsection{Book}
+\input{../CVsections/publications/books}
+
+\subsection{Book chapters }
+\input{../CVsections/publications/chapters}

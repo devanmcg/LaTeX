@@ -1,0 +1,48 @@
+\documentclass[parskip=half, 
+			   fontsize=12pt,
+			   paper=a4]				
+{scrartcl}
+\input{../AppSetupOptions} % contains scrletter
+
+\begin{document}
+	\begin{letter}{Smithsonian hiring official \\ Research Ecologist}
+\setlength{\parindent}{10pt}
+
+\opening{To whom it might concern:}  
+		
+I write with enthusiasm to be considered for the open Research Ecologist position with the Great Plains Science Program. 
+After more than 15 years working in academic and research environments, I seek the opportunity to more directly employ my experience with grassland science and restoration to the conservation of these ecosystems. 
+I believe shifting my operational scope to working within the Smithsonian's Great Plains Science Program will allow me to apply my knowledge and skills directly to urgent problems in grassland conservation. 
+
+My research experience is directly relevant to the  Great Plains Science Program, having been focused on the Great Plains for my entire career. 
+My research and project management skills are directly applicable to developing and implementing science-based solutions for the conservation, restoration, and management of healthy grasslands and their biodiversity.   
+
+My primary qualifications include:   
+
+\begin{itemize} 
+	\item \emph{Proven ability to publish research findings.} I have contributed to over 80 peer-reviewed publications, 45 as senior author. 
+I have worked across scales, from leaves and greenhouse pots; to plots, pastures, and landscapes; to remotely-sensed data at continental scales.
+This main focus of this work has been rangeland ecology. 
+\item \emph{Robust analytical skill set.} I am highly proficient in the R statistical environment, after nearly 20 years of experience with data visualization, regression and multivariate analysis, and building workflows applicable to large and unwieldy datasets, even those that require multicore cluster computer resources. 
+As evidenced by a number of recent publications, I have developed geospatial analysis skills including remotely-sensed data processing. 
+\item \emph{Experience with lab leadership, mentorship, training.} I have mentored several undergraduate and post-graduate researchers throughout my career, managing funding and other resources at the lab level.
+As a Fulbright scholar in South Africa, I co-mentored two first-generation university students on their post-graduate projects and helped them get their work published.
+As a USDA scientist, I managed a lab with internal and external funding, technical staff, and seasonal interns. 
+
+\item \emph{Proven ability to secure and manage extramural funding.} I have contributed to successfully-funded grant proposals summing to over \$2.6 million. 
+I am experienced in both leading multi-PI projects and making specific contributions within a multi-disciplinary team. 
+
+\end{itemize}
+
+I believe that the breadth of my skill set, diversity of science and management experience, and systems perspective will provide a unique and beneficial contribution to the Smithsonian's Great Plains Science Program. 
+I appreciate your consideration of my application. 
+
+%\vspace{-1.7cm} 		
+\closing{ } %eg. Regards
+%\cc{another dude}
+\vspace{-5cm} 
+\end{letter}
+
+
+
+\end{document}

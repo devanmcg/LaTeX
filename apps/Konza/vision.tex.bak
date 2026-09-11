@@ -1,0 +1,127 @@
+\documentclass[fontsize=12pt]{tufte-handout}
+\title{A vision for Konza}
+\author[ Devan Allen McGranahan]{Devan Allen McGranahan }
+\date{ }
+%%
+%% P R E A M B L E 
+%%
+
+\usepackage [english]{babel}
+\usepackage [autostyle, english = american]{csquotes}
+\MakeOuterQuote{"}
+\usepackage{graphicx}
+	\graphicspath{{../../figures/}}
+\usepackage{booktabs}
+\usepackage{units} 
+\usepackage{xcolor}
+\usepackage{geometry}
+\geometry{right=6.25cm, left=2cm, top = 2cm, bottom=3cm}
+\PassOptionsToPackage{hyphens}{url}\usepackage{hyperref}
+
+\hypersetup{ colorlinks,
+    linkcolor={red!50!black},
+    citecolor={blue!50!black},
+    urlcolor={blue!80!black} }
+\renewcommand{\topfraction}{.7}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.15}
+\renewcommand{\floatpagefraction}{.5}
+\newenvironment{computercode}{\ttfamily}{\par}
+
+%\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault} 
+
+
+\begin{document}
+\maketitle
+
+The biogeographical context of the Konza Prairie Biological Station is unmatched for investigating the ecology of tallgrass prairie, information that is relevant not only to Kansas but also to humid open ecosystems worldwide. 
+Meanwhile, the land grant tradition of Kansas State University is uniquely suited to support research that advances ecological knowledge while simultaneously supporting sustainable ecosystem service delivery in the grassland landscapes relied upon by rural communities for their livelihoods, across Kansas, the Great Plains, and the world. 
+
+As the Director of Konza, my vision is to amplify the formidable resource capacity of both the Station and the Division of Biology, and leverage the status and aspirations of Kansas State, to fund and conduct top-tier research and education that not only advances ecological knowledge but makes Kansans more resilient in the face of global change. 
+This vision consists of three main themes: 
+\begin{itemize}
+	\item Advance science necessary for adapting to global change while maintaining unique long-term programs 
+	\item Develop and strengthen stakeholder relationships and pursue diverse funding sources
+	\item Bolster existing international collaborations and seek out new, mutually-beneficial relationships in the Western Hemisphere
+\end{itemize}
+
+
+%\begin{marginfigure}[-3.0in]
+%	\begin{center}
+%		\includegraphics[width=2in, trim={0 0cm 0 0},clip=true]{FocusGroup}
+%		\caption{The Extension co-PI on my AFRI Rapid Response grant leads a focus group of ranchers and agency managers in a co-production of science workshop on post-wildfire grazing. } \label{fig:FocusGroup}
+%	\end{center}
+%\end{marginfigure}
+
+%\begin{marginfigure}[-0.5in]
+%	\begin{center}
+%		\includegraphics[width=2in, trim={0 0cm 0 0},clip=true]{StreeterFire_17}
+%		\includegraphics[width=2in, trim={0 0cm 0 0},clip=true]{OikosMap}
+%		\caption{My \href{https://doi.org/10.1111/oik.11195}{\emph{Oikos}  (2025)} paper compared the relative influence of top-down, disturbance-driven heterogeneity (\emph{top}) against bottom-up, inherent environmental variability (\emph{bottom}) on forage quality, availability, and livestock spatial distribution.} \label{fig:Oikos}
+%	\end{center}
+%\end{marginfigure}  
+
+\subsection{Maintain long-term programs while supporting research on change}
+
+There is no question that Konza is, colloquially, a flagship for long-term research, in addition to being a core location for the formal Long-Term Ecological Research program. 
+Ensuring that long-term research proceeds at Konza is likely the top priority of the Director, and my experience with long-established grassland research stations through USDA ARS gives me bureaucratic and administrative insight into what I understand, as a scientist, to be an essential endeavor. 
+
+At the same time, scientists and stakeholders are anxious to understand how ecological systems will respond to myriad global environmental changes.
+Questions pertaining to global change often appear to move along a two-way street: Not only must we understand how agents of global change  impact biodiversity and ecosystem service delivery, but we must also understand how changes in biodiversity affect ecosystem function, stability, and service delivery.\sidenote{One recent example of funding support for such research has been the NSF Biodiversity on a Changing Planet (BoCP) program.}
+When cause and effect are potentially connected, experiments that use approaches such as dose-response relationships and focus on understanding functional mechanisms are often most efficient. 
+These are also challenging studies to conduct, and require the supportive structure Konza and the Division of Biology can provide.
+
+Konza itself is already addressing global change through the long-term research framework, such as through participation in maintained experimental networks such as the Nutrient Network and DroughtNet. 
+As Director I am committed to facilitating collaborations within the Division of Biology and with extramural researchers to design novel experiments that support additional investigations of tallgrass prairie responses to agents of global change. 
+
+\subsection{Diversify funding, stakeholders to enhance operational resilience}
+
+Recent modifications to specific federal science funding programs like the National Science Foundation (NSF) highlight a more general need for institutions like Konza to ensure operational resilience through (1) diverse funding sources and (2) diverse stakeholder communities. 
+Fortunately, large stakeholder groups, when defined by their interests, are also often associated with specific sources of funding. 
+Although complementing the Konza budget with short- to medium-term grants is unlikely to provide complete redundancy in the event core LTER funding schemes change, building a broader tent will certainly increase the voices who can speak to the positive impacts of Konza and the broad value of the research and education done there. 
+
+%\begin{marginfigure}
+%	\begin{center}
+%		\includegraphics[width=2in, trim={0 -2cm 0 0},clip=true]{FocusGroup}
+%		\includegraphics[width=2in, trim={0 0cm 0 0},clip=true]{BurningGrazing}
+%		\caption{Co-production of science is a means to ensure research activities address stakeholder concerns by making scientists aware of management challenges at the stage of formulating hypotheses.  } \label{fig:BurningGrazing}
+%	\end{center}
+%\end{marginfigure} 
+
+\paragraph{Ranchers and the Agricultural Experiment Station} 
+An obvious stakeholder group that urgently requires ecological knowledge to adapt to global change are extensive livestock producers who rely on functioning, resilient, native species-dominated grasslands. 
+Changes to precipitation, fire regimes, and woody encroachment mean ranchers need research that goes beyond the comparison of grazing systems and other traditional foci of range management. 
+Concurrently, the agricultural context (1) opens up additional funding sources such as the USDA National Institute of Food and Agriculture, and (2) beckons collaborations with K-State colleagues in the College of Agriculture and across the state via the Kansas Agricultural Experiment Station.\sidenote{As a tenured professor of Range Science with an AES appointment at North Dakota State University, I have considerable experience working with 3 remote Research \& Extension Centers and collaborating with their scientists on successful USDA NIFA funding.
+}
+%As just one example from wildland fire, a prominent ``wicked problem'' in rangeland management is how to approach livestock grazing in the wake of wildfire. 
+%As the frequency and extent of wildfires increase in Kansas and throughout the Great Plains, understanding the impacts of post-fire grazing on long-term rangeland sustainability is essential.
+%But without sound science supporting rapid re-stocking, concerns over long-term impacts to soil and plant resources remain valid.\sidenote{My own research suggests some US ranchers forego 50\textendash 100 kg$\cdot$ ha\textsuperscript{-1} of crude protein by keeping livestock off rangeland the first season  after it burns\textemdash nearly 100 Animal Unit$\cdot$Days$\cdot$ha\textsuperscript{-1}.} 
+%While one hopes wildfire research remains limited on Konza, 
+
+
+
+\paragraph{Tribal collaborations} The discipline of ecology is increasingly inclusive of Indigenous ways of knowing, often integrated with Western science through Traditional Ecological Knowledge frameworks. 
+Beyond potential differences in objectives and methods for land management, in many instances directly involving Indigenous community members in the actions of land management is an act of addressing intergenerational trauma and facilitating storytelling as a means of intergenerational knowledge transfer. 
+Wildland fire use is especially topical in Indigenous ecology,\sidenote{I collaborated with the Shakopee Mdewakanton Sioux Community to develop ``Fire as Medicine'', a successful proposal for the NSF Fire Science Innovations through Research and Education (FIRE) program, which was unfortunately terminated in spring 2025.} and the legacy of cultural burning in the Flint Hills makes Konza an ideal location to facilitate Tribal collaborations in research and education.
+Within Kansas, opportunities for Tribal collaborations might begin with Haskell Indian Nations University in Lawrence. 
+
+\subsection{Maintain and expand international collaboration}
+
+A recurring theme in my interactions through the Grassland Society of Southern Africa (GSSA) is the influence of experiences at Konza on our international colleagues. 
+K State Division of Biology faculty have developed  research projects in South Africa, and collaborations in the Kruger National Park, with the South African Environmental Observation Network (SAEON), and with the National Research Foundation (NRF) ought to be reinforced and expanded.\sidenote[][-1cm]{I have been working in Southern Africa since 2004, have received funding from both the Fulbright Foundation and NRF to work at South African universities, and I maintain active professional relationships with university scientists and the GSSA.}
+A number of US-based research funding organizations, including NSF and USDA NIFA, have specific funding mechanisms to collaborate with institutions such as South Africa's NRF. 
+
+The K State Division of Biology might also  collaborate with grassland scientists in South America, potentially using examples from Konza to increase long-term research  beyond  existing NutNet and DroughtNet locations in Argentina and Brazil. 
+More grassland research from South America has been appearing in international English language journals, and there are many opportunities to develop research collaborations in Argentina, Uruguay, and Brazil.\sidenote[][-2cm]{I have professional contacts with grassland scientists in Argentina at the Univerity of Buenos Aires and the National Scientific and Technical Research Council (Consejo Nacional de Investigaciones Cient\'{i}ficas y T\'{e}cnicas, CONICET), and in Uruguay at the University of the Republic in Montevideo.
+Uruguay also supports grassland science through the National Institute of Agricultural Research (Instituto Nacional de Investigaci\'{o}n Agropecuaria, INIA).}
+It is especially interesting that much of the research on fire-plant-grazing relationships from South America are both relatively mechanistic and consider cultural questions such as the relationship between land management, ecosystem function, and sustainable agricultural production. 
+
+
+
+ 
+
+
+   
+
+\end{document}

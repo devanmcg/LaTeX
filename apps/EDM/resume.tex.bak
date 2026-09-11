@@ -1,5 +1,5 @@
 \documentclass[11pt,letterpaper]{article}
-\include{TeXstras}
+\include{../../resumes/TeXstras}
 
 \begin{document}
 
@@ -11,19 +11,19 @@
 
 \section*{Executive Profile}
 \begin{quotation}
-Wildfire mitigation and fire ecology leader with more than 15 years of experience directing research, technical programs, and collaborative initiatives focused on wildfire behavior, fuels management, prescribed fire, landscape resilience, and risk assessment. 
-Internationally recognized subject-matter expert with more than \$2.6 million in competitive funding, 80+ peer-reviewed publications, and extensive experience translating complex scientific findings into actionable recommendations for agencies, partners, and decision-makers.
+Wildfire mitigation and fire ecology leader with 15$+$ years of experience directing research, technical programs, and collaborative initiatives focused on wildfire behavior, fuels management, prescribed fire, landscape resilience, and risk assessment. 
+Internationally recognized subject-matter expert and author with more than \$2.6 million in competitive funding, 80+ peer-reviewed publications, and extensive experience translating complex scientific findings into actionable recommendations for agencies, partners, and decision-makers.
 
 Brings highly transferable expertise for utility wildfire mitigation through landscape-scale risk modeling, remote sensing, infrastructure-adjacent wildfire research, stakeholder collaboration, regulatory reporting, and leadership of multidisciplinary technical teams.
 \end{quotation}
 
 \section*{Core Competencies}
 \begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X@{}}
-Wildfire Mitigation Planning & Wildfire Risk Assessment & Fire Behavior \& Fire Ecology \\
-Prescribed Fire & Fuel Management & Remote Sensing \& GIS \\
-Spatial Analysis & Landscape Resilience & Project \& Program Management \\
-Executive Presentations & Stakeholder Engagement & Cross-Functional Leadership \\
-Proposal Development & Technical Writing & Grant Management \& Data Analysis
+Wildfire Mitigation Planning & Wildfire Risk Assessment & Fuels \& Fire Behavior  \\
+Prescribed Fire & Code-based Data Workflows & Remote Sensing \& GIS \\
+Geospatial Analysis & Landscape Resilience & Project \& Program Management \\
+Executive Presentations & Stakeholder Engagement & Big Data Management \\
+Proposal Development & Technical Writing & Grant Management 
 \end{tabularx}
 
 \RaggedRight 
@@ -35,6 +35,7 @@ Proposal Development & Technical Writing & Grant Management \& Data Analysis
 \item Directed multidisciplinary teams studying wildfire behavior, fire effects, fuels management, prescribed fire, and ecosystem resilience.
 \item Designed and implemented landscape-scale research integrating field monitoring, remote sensing, and geospatial analysis.
 \item Managed project schedules, research priorities, budgets, deliverables, and collaborations across multiple partner organizations.
+\item Managed full-time permanent and seasonal Federal employees.
 \item Presented technical recommendations to scientific, agency, and stakeholder audiences through conferences, workshops, and invited presentations.
 \item Published influential research supporting wildfire risk reduction and evidence-based land management.
 \end{itemize}
@@ -42,12 +43,12 @@ Proposal Development & Technical Writing & Grant Management \& Data Analysis
 \role{North Dakota State University --- Associate/Assistant Professor}{2014--2021}
 \begin{itemize}
 \item Established an internationally recognized fire ecology and prescribed fire research program.
-\item Secured more than \$2.6 million in competitive federal, state, and private funding.
+\item Received numerous competitive funding awards from federal, state, and institutional sources.
 \item Led concurrent research initiatives requiring strategic planning, staffing, budgeting, and performance management.
 \item Supervised graduate students, research staff, and interdisciplinary collaborators.
 \item Built partnerships with universities, federal agencies, nonprofits, and private stakeholders.
 \item Authored the textbook \textit{Ecology of Fire-Dependent Ecosystems}.
-\item Developed open-source, DIY fire science applications.
+\item Developed open-source, DIY wildland fire monitoring applications.
 \end{itemize}
 
 \role{University of KwaZulu-Natal (South Africa) --- Fulbright Scholar}{2013--2014}
@@ -78,13 +79,22 @@ Faller A (FAL-A) & Firing Boss (Trainee) &
 \end{tabularx}
 
 \section*{Professional Service}
-Leadership roles with the Tallgrass Prairie \& Oak Savanna Fire Science Consortium; reviewer for NSF, USDA, and numerous scientific journals; editorial service for leading ecology and rangeland journals.
+Leadership roles with the Tallgrass Prairie \& Oak Savanna Fire Science Consortium; Grant proposal reviewer for NSF, USDA, and funding organizations in Netherlands and UK; peer reviews for over 100 scientific journals; editorial service for leading ecology and rangeland journals.
+
+\section*{Awards}
+\begin{awards}
+	\AwItem \award{Early Career Award}{Association for Fire Ecology}{2021} 
+	\AwItem \award{Outstanding Young Range Professional}{Society for Range Management}{2021}
+	\AwItem \award{\href{https://youtu.be/lsDg8zk1x7U?si=1IWsBJS_0CZbfnL3}{Best Oral Presentation}}{Grassland Society of Southern Africa}{2020}
+	\AwItem \award{Fulbright Teaching/Research Fellowship}{}{2013}
+	\AwItem \award{Thomas J. Watson Fellowship}{}{2004}
+\end{awards}
 
 \section*{Education}
 \begin{education}
-\editem \degree{PhD, Ecology \& Evolutionary Biology}{Iowa State University}{2011} 
-\editem \degree{MSc, Sustainable Agriculture and Animal Ecology}{Iowa State University}{2008}
-\editem \degree{BA, Biology}{Grinnell College}{2004}
+\EdItem \degree{PhD, Ecology \& Evolutionary Biology}{Iowa State University}{2011} 
+\EdItem \degree{MSc, Sustainable Agriculture and Animal Ecology}{Iowa State University}{2008}
+\EdItem \degree{BA, Biology}{Grinnell College}{2004}
 \end{education}
 
 \end{document}
