@@ -8,9 +8,14 @@
 
 \usepackage{sectsty} % Enables custom section titles
 \allsectionsfont{\usefont{OT1}{phv}{b}{n}}
-\titlefont{\color{BisonGreen}}
 \subsectionfont{\color{BisonGreen!80}}
 \subsubsectionfont{\color{BisonGreen!60}}
+
+\makeatletter
+\renewcommand{\title}[1]{\renewcommand{\@title}{\color{\@titlecolor}#1}}
+\newcommand{\@titlecolor}{BisonGreen}
+\newcommand{\titlecolor}[1]{\renewcommand{\@titlecolor}{#1}}
+\makeatother
 
 \usepackage [english]{babel}
 \usepackage [autostyle, english = american]{csquotes}
@@ -36,7 +41,7 @@
 \usepackage[latin9]{inputenc}
 
 \usepackage{amssymb}
-\usepackage{epigrafica}
+%\usepackage{epigrafica}
 \renewcommand\familydefault{\sfdefault} 
 
 %\pagestyle{fancy}
