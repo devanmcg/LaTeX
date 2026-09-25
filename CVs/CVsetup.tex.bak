@@ -53,16 +53,19 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
 \frenchspacing
-\usepackage{amsmath}
 %\newcommand{\bullet}{\raisebox{.3ex}{\tiny$\; \bullet \;$}}
 \renewcommand{\arraystretch}{1.25}
 \usepackage{fancyhdr}
-\pagestyle{fancy}
-\lhead{ }
-\chead{\textit{Devan Allen McGranahan $\cdot$ Curriculum Vitae}}
-\rhead{ }
-\usepackage{mathpazo}
-\usepackage{soul}
+\pagestyle{fancy}{%
+	\fancyhf{} % clear all header and footer fields
+	\fancyfoot[C]{\sffamily\fontsize{9pt}{9pt}\selectfont\thepage} % except the center
+	\renewcommand{\footrulewidth}{0pt}
+	\chead{\textit{Devan Allen McGranahan $\cdot$ Curriculum Vitae}} 
+	}
+
+
+%\usepackage{mathpazo}
+%\usepackage{soul}
 
 % Adjust indentation of headings
 \usepackage{titlesec}
@@ -75,6 +78,6 @@
 \titlespacing*{\subsubsection}
 {20pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
 
-
+%\usepackage{amsmath}
 
 \makeatother

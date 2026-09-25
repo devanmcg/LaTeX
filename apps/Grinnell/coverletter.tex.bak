@@ -2,46 +2,48 @@
 			   fontsize=12pt,
 			   paper=a4]				
 {scrartcl}
-\input{../SetupOptions} % contains scrletter
+\input{LetterSetup} % contains scrletter
 
 \begin{document}
-	\begin{letter}{Search Committee \& Chair \\ Visiting Assistant Professor of Environmental Studies \& Science }
+	\begin{letter}{Search Committee \& Chair \\ Tenure-track position in Biology}
 \setlength{\parindent}{10pt}
 
 \opening{To whom it might concern:}  
 		
-I write with enthusiasm to be considered for the visiting position in Environmental Studies \& Science. 
-With a liberal arts background in environmental studies, my career has focused on researching and teaching the principles of sustainable ecosystem management. 
-
+I write with great enthusiasm to be considered for the open tenure-track position in the Department of Biology at Grinnell College. 
 After five years in Federal service as a full-time researcher, I seek to restore teaching, undergraduate student mentorship, and the vibrancy of campus culture back into my professional life. 
-This visiting position seems an ideal opportunity for me to become reacquainted with teaching in a liberal arts environment without a substantial move from the Western landscapes in which I have found my place.  
+I have also learned that having an employer that shares my values is critical to my job satisfaction.
 
-My primary qualifications include:   
+While having benefited from the Grinnell experience as a student does not alone qualify one to contribute to it as a faculty member, I hope these materials convey my unique ability to promote Grinnell's core values while integrating robust research with a high standard of teaching. 
+
+Simply stated, I seek a career in which I can focus on teaching and have it matter to both students and my colleagues; conduct research in an environment that values learning and discovery above publication count; and intentionally pursue supporting extramural funding, not be obligated to win grants simply to survive.
+
+My qualifications include:   
 
 \begin{itemize} 
- 	\item \emph{Direct experience teaching climate science in introductory environmental studies courses.} At Sewanee I personally designed and taught a completely new introductory section of Environmental Studies that featured a strong focus on global climate science. 
- 	I am well versed in climate change science, specifically, as several elements of my research have been couch in, or relevant to, climate change and adaptive management. 
- 	\item \emph{Professional experience with hydrology.} 
- 	Hydrology is a core component of rangeland management. 
- 	My extensive experience with teaching and studying range science will contribute to my ability to develop coursework in hydrology. 
-	\item \emph{Experience with student mentorship \& training.} At Sewanee, I mentored undergraduate research that culminated in presentations at an international professional meeting.
-	At NDSU, I graduated 1 PhD student and MS students and developed coursework enabling students to use R in their thesis work. 
-	I have led graduate and undergraduate student crews as a burn boss, providing hands-on Rx fire experience and training.
-	\item \emph{Novel contributions to ecological education.} I am the lead author of a textbook, ``The Ecology of Fire-Dependent Ecosystems,'' based on courses I have developed. 
-	I am a founding member of the instructional cadre for the Hands-On Fire Science Workshop,  an ongoing, 5-year collaboration between The Nature Conservancy and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium.
-\end{itemize}
-
-I bring additional real-world experience to the liberal arts campus:
-
-\begin{itemize}
-	\item \emph{International recognition.} I began working in Southern Africa as a Watson Fellow and returned as a faculty Fulbright Fellow.
-	I maintain active collaborations in South Africa and remain involved with the Grassland Society of Southern Africa\textemdash I presented a keynote address in 2024 and have been an author and guest editor for special issues of the \emph{African Journal of Range \& Forage Science}. 
-	I have chaired the Society of Range Management's International Affairs Committee. 
-	\item \emph{Proven ability to publish research findings.} I have contributed to over 80 peer-reviewed publications, 45 as senior author. 
+ 	\item \emph{Experience teaching biology and environmental studies at a selective liberal arts college.} My post-doc was a teaching position at Sewanee, The University of the South\textemdash a Watson school\textemdash where I designed and taught introductory and upper-level courses for Environmental Studies and Biology majors that routinely used peer-review literature as course material. 
+ 	I received mentorship from two senior faculty members on campus, and participated in professional development through a peer group of post-docs and mentors across the Associated Colleges of the South. 
+	\item \emph{Proven ability to mentor undergraduate researchers.} I have mentored 11 undergraduate researchers, resulting in five peer-reviewed publications and five student conference presentations.
+	Mentorship included study design, data collection, data analysis and visualization using the R statistical environment, and developing presentations and papers. 
+	\item \emph{Novel contributions to ecological education.} I am the lead author of a textbook, ``The Ecology of Fire-Dependent Ecosystems,'' based on an original course I developed over several iterations. 
+	I am a founder of the Hands-On Fire Science Workshop, an ongoing, 5-year collaboration between The Nature Conservancy in northern Missouri and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium.
+	I have been invited to lead a one-day version of this workshop in South Africa, pending logistical coordination. 
+	\item \emph{Proven ability to publish research findings.} I have contributed to over 80 peer-reviewed publications and book chapters, 45 as senior author. 
 	I have worked across scales, from leaves and greenhouse pots; to plots, pastures, and landscapes; to remotely-sensed data at continental scales.
-	My work focuses on wildland fire and livestock production. 
+	I have also published social science research and papers on policy.
+	\item \emph{International recognition.} I began working in Southern Africa as a Watson Fellow and returned as a faculty Fulbright Fellow, teaching and mentoring student researchers in South Africa.
+	I maintain active collaborations in South Africa and remain involved with the Grassland Society of Southern Africa\textemdash I presented a keynote address in 2024 and am an Associate Editor for the \emph{African Journal of Range \& Forage Science}. 
+	
 	\item \emph{Proven ability to secure extramural funding.} I have contributed to successfully-funded grant proposals summing to over \$2.6 million.
-\end{itemize} 
+	
+	\item \emph{Experience developing open-science tools and platforms.} All of my research and teaching makes use of freely-available software. 
+	I have also used the open-source Arduino platform to develop several low-cost environmental sensors and dataloggers, the plans and code for which I have both published in peer-review journals and made freely available online. 
+	
+	\item \emph{Expert in grassland ecology and management within the socio-ecological context of global change.} 
+	My career has focused on grasslands in the Great Plains and South Africa, studying mostly their ecology but also impacts of urbanization and energy development as well as research on perceptions of land use. 
+	This breadth of experience serves both core education in the theory and practice of ecology, as well as environmental studies more broadly.
+	I am uniquely suited to incorporate CERA in not only my teaching, research, and student mentorship, but also develop interdisciplinary collaborations with faculty across campus.
+\end{itemize}
 
 My experience and perspective will provide a unique and beneficial contribution to Environmental Studies \& Science at Colorado College. 
 I appreciate your consideration of my application. 

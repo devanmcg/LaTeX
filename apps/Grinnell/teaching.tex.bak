@@ -1,27 +1,32 @@
 \documentclass{tufte-handout}
+\input{../TufteSetup}
 \title[]{Teaching statement}
 \author[ Devan Allen McGranahan]{Devan Allen McGranahan }
 \date{ }
-%%
-%% P R E A M B L E 
-%%
+
+\usepackage[svgnames]{xcolor} 
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
 
 \usepackage [english]{babel}
 \usepackage [autostyle, english = american]{csquotes}
 \MakeOuterQuote{"}
 \usepackage{graphicx}
-	\graphicspath{{../figures/}}
+	\graphicspath{{../../figures/}}
 \usepackage{booktabs}
 \usepackage{units} 
-\usepackage{xcolor}
 \usepackage[]{geometry}
 \geometry{right=7cm, left=2cm, top = 1cm, bottom = 2cm}
 \PassOptionsToPackage{hyphens}{url}\usepackage{hyperref}
 
 \hypersetup{ colorlinks,
-    linkcolor={red!50!black},
-    citecolor={blue!50!black},
-    urlcolor={blue!80!black} }
+    allcolors = {BisonGreen} }
+
+\usepackage{sectsty} % Enables custom section titles
+%\allsectionsfont{\usefont{OT1}{phv}{b}{n}}
+\subsectionfont{\color{BisonGreen!80}}
+\subsubsectionfont{\color{BisonGreen!60}}
+
 %\renewcommand{\topfraction}{.6}
 %\renewcommand{\bottomfraction}{.7}
 \renewcommand{\textfraction}{.15}
@@ -42,7 +47,10 @@
 \maketitle
 
 \begin{displayquote}
-Liberal education in wildlife is not merely a dilute dosage of technical education. It calls for somewhat different teaching materials and sometimes even different teachers. The objective is to teach the student to see the land, to understand what he sees, and enjoy what he understands. I say land rather than wildlife, because wildlife cannot be understood without understanding the landscape as a whole. Such teaching could well be called land ecology rather than wildlife, and could serve very broad educational purposes.
+Liberal education in wildlife is not merely a dilute dosage of technical education. It calls for somewhat different teaching materials and sometimes even different teachers. 
+The objective is to teach the student to see the land, to understand what he sees, and enjoy what he understands. 
+I say land rather than wildlife, because wildlife cannot be understood without understanding the landscape as a whole. 
+Such teaching could well be called land ecology rather than wildlife, and could serve very broad educational purposes.
 \begin{flushright}
 \textemdash Aldo Leopold, \emph{The Role of Wildlife in a Liberal Education}, 1942
 \par\end{flushright}
@@ -55,10 +63,11 @@ Liberal education in wildlife is not merely a dilute dosage of technical educati
 \end{center}
 \end{marginfigure}
 
- As my worldview is shaped by Aldo Leopold, so is my teaching. 
- I created a course on the development of Leopold's Land Ethic (Fig.~\ref{fig:leopold-final}), and his perspective on integrating production and conservation is present in my classroom as students think critically, use their own experiences to develop patterns and explain new phenomena, and consider expectations of end-users, whether building models or writing management plans. 
+ As my worldview is strongly shaped by Aldo Leopold, so is my teaching. 
+ I created an upper-level Environmental Studies course on the development of Leopold's Land Ethic (Fig.~\ref{fig:leopold-final}), and his holistic perspective on viewing real-world problems through the lens of ecology is present in my classroom\textemdash students are encouraged to think critically and use their own experiences to identify patterns and explain newly-encountered phenomena. 
  
-Diverse teaching experiences contribute to my development as an educator, with complementary experiences in both interdisciplinary liberal arts, traditional land grant programs, and classrooms in South Africa. While philosophy is necessarily plastic, I have identified the components of leading students towards an ecological perspective.
+Diverse teaching experiences contribute to my development as an educator, with experience on a selective liberal arts campus, a traditional land grant program, and classrooms in South Africa.
+While philosophy is necessarily plastic, I have identified the components of empowering students to understand and critically apply ecological theory.
 
 \begin{marginfigure}
 	\begin{center}
@@ -67,14 +76,15 @@ Diverse teaching experiences contribute to my development as an educator, with c
 	\end{center}
 \end{marginfigure}
 
-My post-doctoral position at Sewanee had a 50\% teaching appointment and I received teaching-specific mentorship from highly effective colleagues. 
-Sewanee has a tradition of integrating field experiences into coursework and I leveraged these resources to achieve objectives in learning, research, and land management experience.  
-I collaborated with colleagues and led students to develop a patch burn-grazing project on campus (Fig.~\ref{fig:beef}). 
-Students participated in burn planning, fire break construction, and prescribed fire operations and produced beef for the campus dining hall, two national student presentations, and a peer-reviewed paper. 
+My post-doctoral position at Sewanee had a 50\% teaching appointment and I received teaching-specific mentorship from highly effective colleagues in Biology and Environmental Studies.
+%\sidenote{Additionally, I was part of a Mellon-funded professional development program in which I met semi-annually with other teaching post-docs and their mentors.}
+With a 13,000 acre campus that serves as a field station, Sewanee has a tradition of integrating field experiences into coursework and I leveraged these resources to achieve objectives in both my didactic teaching and mentored undergraduate research.  
+I collaborated with colleagues and led students to develop a fire-grazing project on campus (Fig.~\ref{fig:beef}). 
+Students participated in prescribed fire operations and produced beef for the campus dining hall, two national student presentations, and two peer-reviewed papers. 
 
 \subsection{Pedagogy}
 
-\begin{marginfigure}
+\begin{marginfigure}%[-1cm]
 	\begin{center}
 		%\setkeys{Gin}{width=1.1\textwidth}
 		\includegraphics[width=2in,trim={0 0 0 0cm},clip=true]{Bloom3}
@@ -82,14 +92,7 @@ Students participated in burn planning, fire break construction, and prescribed 
 	\end{center}
 \end{marginfigure}
 
-\paragraph{Bloom's taxonomy}
-I design my courses around Bloom's taxonomy (Fig.~\ref{fig:bloom}). 
-For example, the typical model for Range Plants is to learn a set number of specimens for the SRM Plant ID contest, an approach that emphasizes \emph{recollection} but little else. 
-I take a biogeographical and phylogenetic approach to specimen selection and grouping, introducing students to patterns in plant characteristics. 
-I also teach traits at the family and genus levels, providing three species of a genus for study and a fourth, unknown species from the genus on the test. 
-These tactics operate at the \emph{application} and \emph{analysis} levels. 
-
-\begin{marginfigure}
+\begin{marginfigure}%[-1cm]
 	\begin{center}
 		%\setkeys{Gin}{width=1.1\textwidth}
 		\includegraphics[width=2in,trim={0 0 0 0cm},clip=true]{range_plants}
@@ -99,13 +102,21 @@ These tactics operate at the \emph{application} and \emph{analysis} levels.
 	\end{center}
 \end{marginfigure}
 
+\paragraph{Bloom's taxonomy}
+I design my courses around Bloom's taxonomy (Fig.~\ref{fig:bloom}). 
+For example, the typical model for Range Plants is to learn a set number of specimens for a national Plant ID contest, an approach that emphasizes \emph{recollection} but little else. 
+I took a biogeographical and phylogenetic approach to specimen selection and grouping, introducing students to patterns in plant characteristics. 
+I also taught traits at the family and genus levels, provided three species of a genus for study and a fourth, unknown species from the genus on the test. 
+These tactics operate at the \emph{application} and \emph{analysis} levels. 
+
 Likewise, writing ratchets up Bloom's taxonomy. 
 \emph{Understanding} and \emph{application} are reinforced through in-class group work (Fig.~\ref{fig:plants}) and peer mentoring, leaving out-of-class writing assignments to focus on \emph{analysis} and \emph{evaluation}. 
 In such assignments, students must select on their own the relevant course material appropriate to address novel problems presented in the assignment. 
 Finally, \emph{creation} is enabled in semester-long writing projects such as the 600-word argumentative op-ed pieces in my fire ecology class, in which students apply course material to a novel problem of their choosing.
 
-Although I anticipate challenges from AI in written submissions, the specific nature of the content to which students are expected to respond and combine, along with expectations of higher degrees of creativity and synthesis, ought to at least make AI-generated submissions easier to detect. 
-If problematic AI use persists, my courses can easily shift to accommodate more in-class, hand-written assignments. 
+Although I anticipate challenges from AI in written submissions, I hold on to hope that Grinnell's culture is likely one of the best places in academia to manage this challenge. 
+Perhaps the nature of the material to which Grinnell students are expected to respond and synthesize, along with expectations of higher degrees of creativity, will at least make AI-generated submissions easier to detect. 
+If problematic AI use persists, my courses can easily shift to accommodate more in-class, hand-written assignments in addition to oral examinations I have used in the past. 
 
 \paragraph{Teaching style} 
 
@@ -122,8 +133,11 @@ I wait for answers from students, and prompt them to develop their initial thoug
 	\end{center}
 \end{marginfigure}
 
-I often teach directly from the primary literature to show how science is conducted, presented, and interpreted. 
+I am experienced with teaching directly from the primary literature to show how science is conducted, presented, and interpreted. 
 In my Introduction to Environmental Studies class at Sewanee, I merged peer-reviewed papers into .pdf files behind popular science write-ups, so that students less familiar with technical science writing could learn while also having direct access to the research behind controversial topics like climate change. 
+
+Upper-level undergraduate courses\textemdash Ecological Integrity in Agriculture, Ecology of Fire-Dependent Ecosystems\textemdash relied heavily on  peer-reviewed papers, at least two per day, with points of comparison or contrast I directed students to explore in written reflections and in-class discussions.
+After three iterations, the latter course formed the backbone for the textbook I led, ``\href{https://doi.org/10.1201/9780429487095}{Ecology of Fire-Dependent Ecosystems}''; in fact, one classroom discussion turned into building what became Table 5.5, general organismal survival strategies and characteristic tactics, on the whiteboard, after I challenged students to look beyond specific plant vs. animal adaptations and describe strategic patterns. 
 
  \begin{marginfigure}
 	\begin{center}
@@ -134,21 +148,15 @@ In my Introduction to Environmental Studies class at Sewanee, I merged peer-revi
 	\end{center}
 \end{marginfigure}
 
-I have had a number of different experiences teaching prescribed fire.
-At Sewanee, several labs consisted of hands-on experience with prescribed fire (Fig.~\ref{fig:airport-fire}).
-At NDSU, I trained graduate students in Rx fire planning and operations, including fire weather, ignitions, pumps, and holding. 
-Since 2021, I have participated as a fire science instructor at the Hands-On Prescribed Fire Workshop, a collaboration between The Nature Conservancy, US Fish \& Wildlife Service, and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium. 
-This has developed into an impactful experience for early-career researchers and managers to develop \emph{fire science literacy} through active, hands-on instruction on fuel, fire weather, and fire behavior measurements integrated with live prescribed fire (Fig.~\ref{fig:triangles}). 
-
-\begin{figure*}[b]
-	\begin{center}
-	\caption{The Hands-On Fire Science Workshop aims to develop \emph{fire science literacy} among both prescribed fire managers as well as researchers by addressing three persistent syndromes of lopsided professional development among various members of the wildland fire community. 
-		This figure, modified from \href{https://doi.org/10.1093/jof/107.7.339}{Kobziar et al. 2009 \emph{J For}}, appeared in \href{https://doi.org/10.3390/fire5040121}{my write-up of the Workshop in \emph{Fire}}.  \label{fig:triangles}}
-	\includegraphics[%height=1.75in,
-					width = 1\textwidth, trim={0 0cm 0 0},clip=true]{FireTrainingTriangles}
-	
-	\end{center}
-\end{figure*}
+%\begin{figure*}[b]
+%	\begin{center}
+%	\caption{The Hands-On Fire Science Workshop aims to develop \emph{fire science literacy} among both prescribed fire managers as well as researchers by addressing three persistent syndromes of lopsided professional development among various members of the wildland fire community. 
+%		This figure, modified from \href{https://doi.org/10.1093/jof/107.7.339}{Kobziar et al. 2009 \emph{J For}}, appeared in \href{https://doi.org/10.3390/fire5040121}{my write-up of the Workshop in \emph{Fire}}.  \label{fig:triangles}}
+%	\includegraphics[%height=1.75in,
+%					width = 1\textwidth, trim={0 0cm 0 0},clip=true]{FireTrainingTriangles}
+%	
+%	\end{center}
+%\end{figure*}
 
 \paragraph{Assessment} 
 
@@ -156,17 +164,32 @@ Assessments reinforce my iterative approach to working up Bloom's taxonomy.
 Weekly formative assessments are quizzes over material and prompts for ``muddiest points''. 
 These quizzes are developed by the students, who work in groups to craft questions based on their engagement with course material (Fig.~\ref{fig:plants}). 
 Summative assessments emphasize \emph{evaluation} and \emph{analysis} through take-home essay exams that require critical use of course material. 
-Oral final exams emphasize \emph{evaluation} and \emph{creation} (Fig.~\ref{fig:leopold-final}). 
+Oral final exams emphasize \emph{evaluation} and \emph{creation} (Fig.~\ref{fig:leopold-final}).
 
-\subsection{Course development} 
+\subsection{Inquiry-driven field instruction}
 
-I have a strong record of developing new courses from the ground up to deliver both traditional skill development as well as match emergent curricular needs.
+I have considerable experience teaching students in the field, and am excited by the opportunity to include research into the undergraduate learning experience. 
+I have had a number of different experiences teaching prescribed fire.
+At Sewanee, several labs consisted of hands-on experience with prescribed fire (Fig.~\ref{fig:airport-fire}).
+At NDSU, I trained graduate students in Rx fire planning and operations, including fire weather, ignitions, pumps, and holding. 
+Since 2021, I have participated as a fire science instructor at the Hands-On Prescribed Fire Workshop, a collaboration between The Nature Conservancy, US Fish \& Wildlife Service, and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium. 
+This has developed into an impactful experience for early-career researchers and managers to develop \emph{fire science literacy} through active, hands-on instruction on fuel, fire weather, and fire behavior measurements integrated with live prescribed fire.
 
- \emph{Ecology of Fire-Dependent Ecosystems} not only analyzes fire as an ecosystem process but evaluates how robust science is conducted, interpreted, and applied in socio-ecological frameworks.
-After three iterations materials developed for\textemdash and in\textemdash this course became the textbook ``\href{https://doi.org/10.1201/9780429487095}{Ecology of Fire-Dependent Ecosystems}''. 
+\begin{marginfigure}%[-1cm]
+	\begin{center}
+		%\setkeys{Gin}{width=1.1\textwidth}
+		\includegraphics[width=2in,trim={0 0 0 0cm},clip=true]{GPS}
+		\caption{This GPS datalogger is just one open-source, DIY Arduino project I developed and programmed for research.  } \label{fig:GPS}
+	\end{center}
+\end{marginfigure}
 
-My graduate seminar \emph{Analysis of Ecosystems} and the more open-level  \href{https://www.introranger.org/}{\emph{Intro to \texttt{R}}} both introduce students to the open-source \texttt{R} statistical environment, in which I have worked for nearly 20 years. 
-While we use \texttt{R} to perform statistical analyses, the emphasis is not on the program, or statistics, but developing career-level skills in data visualization, analysis, and presentation.
+My courses at Sewanee had lab periods spent entirely outside, but much of the work was management-focused. 
+I place very high value on the introduction to research provided to me in Bio 150 and Ecology at Grinnell, and am excited to continue this tradition. 
+CERA provides an outstanding opportunity to incorporate hypothesis-driven inquiry into hands-on lab experiences at every level of teaching. 
 
+While my experiences at Grinnell unquestionably made me more prepared to take on graduate-level research than most of my peers, one element I had to develop with little prior undergraduate experience was coding. 
+As an instructor at Grinnell I will integrate not only data wrangling and analysis with R into lab components, but will also seek to introduce students to the construction of their own equipment. 
+I have considerable experience developing open-source, DIY environmental sensors and dataloggers using the STEM-education focused Arduino platform (Fig.~\ref{fig:GPS}). 
+I am eager to explore how this component could be integrated into the inquiry-driven philosophy of Grinnell's biology experience.
 
 \end{document}
