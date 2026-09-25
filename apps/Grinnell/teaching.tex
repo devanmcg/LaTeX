@@ -6,6 +6,10 @@
 %% P R E A M B L E 
 %%
 
+\usepackage[svgnames]{xcolor} 
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
+
 \usepackage [english]{babel}
 \usepackage [autostyle, english = american]{csquotes}
 \MakeOuterQuote{"}
@@ -19,9 +23,7 @@
 \PassOptionsToPackage{hyphens}{url}\usepackage{hyperref}
 
 \hypersetup{ colorlinks,
-    linkcolor={red!50!black},
-    citecolor={blue!50!black},
-    urlcolor={blue!80!black} }
+    allcolors = {BisonGreen} }
 %\renewcommand{\topfraction}{.6}
 %\renewcommand{\bottomfraction}{.7}
 \renewcommand{\textfraction}{.15}
