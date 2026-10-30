@@ -7,6 +7,9 @@
 *.out
 *.txt
 *.synctex
+*.toc
+*.snm
+*.nav
 
 
 .Rproj.user

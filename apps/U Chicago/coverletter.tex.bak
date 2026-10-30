@@ -1,0 +1,45 @@
+\documentclass[parskip=half, 
+			   fontsize=12pt,
+			   paper=a4]				
+{scrartcl}
+\input{../SetupOptions} % contains scrletter
+
+\begin{document}
+	\begin{letter}{Search Committee \& Chair \\ Faculty position in Range Management }
+\setlength{\parindent}{10pt}
+
+\opening{To whom it might concern:}  
+		
+I write with enthusiasm to be considered for the open faculty position in Range Management. 
+My entire career has been focused on researching and teaching the principles of sustainably managing rangeland ecosystems for the delivery of multiple ecosystem services, including food and fiber, to support vibrant rural communities and economies in the US Great Plains. 
+After five years in Federal service, I am selectively looking for opportunities to bring teaching, student mentorship, and the vibrancy of campus culture back into my professional life.
+ 
+
+My primary qualifications include:   
+
+\begin{itemize} 
+	\item \emph{Proven ability to publish research findings.} I have contributed to over 80 peer-reviewed publications, 45 as senior author. 
+	I have worked across scales, from leaves and greenhouse pots; to plots, pastures, and landscapes; to remotely-sensed data at continental scales.
+	My work focuses on wildland fire and livestock production. 
+	\item \emph{Proven ability to secure extramural funding.} I have contributed to successfully-funded grant proposals summing to over \$2.6 million. 
+	\item \emph{Novel contributions to education on rangeland disturbance.} I am the lead author of a textbook, ``The Ecology of Fire-Dependent Ecosystems,'' based on courses I have developed. 
+	I am a founding member of the instructional cadre for the Hands-On Fire Science Workshop,  an ongoing, 5-year collaboration between The Nature Conservancy and the Tallgrass Prairie \& Oak Savanna Fire Science Consortium. 
+	\item \emph{Experience with student mentorship \& training.} At Sewanee, I mentored undergraduate research that culminated in presentations at SRM.
+	At NDSU, I graduated 1 PhD student and MS students and developed coursework enabling students to use R in their thesis work. 
+	I have led graduate and undergraduate student crews as a burn boss, providing hands-on Rx fire experience and training.
+	\item \emph{International recognition.} A former Fulbright Teaching/Research Fellow, I maintain active collaborations in South Africa and remain involved with the Grassland Society of Southern Africa\textemdash I presented a keynote address to the 2024 annual meeting and have been an author and guest editor for special issues of the \emph{African Journal of Range \& Forage Science}. 
+	I have chaired the SRM International Affairs Committee. 
+\end{itemize} 
+
+My experience and perspective will provide a unique and beneficial contribution to the Texas Tech Department of Natural Resources Management, as we work together to serve those who rely upon rangelands for their livelihoods. 
+I appreciate your consideration of my application. 
+
+%\vspace{-1.7cm} 		
+\closing{ } %eg. Regards
+%\cc{another dude}
+\vspace{-5cm} 
+\end{letter}
+
+
+
+\end{document}

@@ -1,0 +1,15 @@
+*.html
+*.Rmd
+
+*.aux
+*.log
+*.gz
+*.out
+*.txt
+*.synctex
+*.toc
+*.snm
+*.nav
+
+
+.Rproj.user

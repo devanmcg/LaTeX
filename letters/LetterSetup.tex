@@ -1,8 +1,15 @@
 \usepackage{pdfpages} 
+\usepackage{pifont}
+\usepackage{amssymb}
+\usepackage{enumitem}
+%\usepackage[svgnames]{xcolor} 
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
+
 \usepackage[colorlinks=true,
-			allcolors=blue, 
-			bookmarks=false]
-		{hyperref}
+allcolors=BisonGreen, 
+bookmarks=false]
+{hyperref}
 
 \usepackage[scaled]{helvet}
 \renewcommand\familydefault{\sfdefault} 
@@ -11,21 +18,21 @@
 \MakeOuterQuote{"}
 
 \usepackage[fromalign=right,
-				fromlogo=on, 
-				foldmarks=off,  
-				fromrule=afteraddress,
-				subject=beforeopening,  % Placement of subject
-				firstfoot=on]
-			{scrletter}
+fromlogo=on, 
+foldmarks=off,  
+fromrule=afteraddress,
+subject=beforeopening,  % Placement of subject
+firstfoot=on]
+{scrletter}
 
-\setkomavar{fromname}{\textbf{Devan Allen McGranahan PhD}} % your name
+\setkomavar{fromname}{\color{BisonGreen}\textbf{Devan Allen McGranahan PhD}} % your name
 \setkomavar{fromaddress}{
 								304 S 3\textsuperscript{rd} St.  \\
 								Miles City, MT 59301 \\ 
 								\href{mailto:devan.mcgranahan@gmail.com}{devan.mcgranahan@gmail.com}} 
 \setkomavar{backaddress}{}
 \setkomavar{signature}{Sincerely, \\
-				{\includegraphics[width=5cm]{../../signature}} \\ 
+				{\includegraphics[width=5cm]{../signature}} \\ 
 				Devan Allen McGranahan  }
 
 \makeatletter
@@ -46,7 +53,7 @@
 \@setplength{refvpos}{5cm}
 \makeatother
 
-\areaset{6.75in}{10in}
+\areaset{6.5in}{10in}
 
 \renewcommand{\raggedsignature}{\raggedright} % make the signature ragged right
 %\setkomavar{fromlogo}{{\includegraphics[width=0.5\textwidth]
