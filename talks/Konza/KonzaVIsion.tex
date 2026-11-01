@@ -1,0 +1,106 @@
+\documentclass[10pt]{beamer}
+
+\usetheme[progressbar=none]{metropolis}
+\usepackage{appendixnumberbeamer}
+\usepackage{FiraSans}
+\usepackage{graphicx}
+\graphicspath{{../../figures/}} 
+\usepackage{mathabx}
+\usepackage{booktabs}
+\usepackage[scale=2]{ccicons}
+\usepackage{adjustbox}
+\usepackage{soul}
+\usepackage[autostyle=false, style=english]{csquotes}
+\MakeOuterQuote{"}
+
+\usepackage{caption}
+\captionsetup[figure]{	labelformat=empty, 
+	font=scriptsize,
+	labelfont=scriptsize, 
+	justification=raggedleft}
+\usepackage{pdfpages}
+
+\usepackage{pgfplots}
+\usepgfplotslibrary{dateplot}
+%\setbeamertemplate{page number in head/foot}{}
+\setbeamertemplate{footline}{}
+%\pagenumbering{gobble}
+
+\usepackage{xspace}
+\newcommand{\themename}{\textbf{\textsc{metropolis}}\xspace}
+
+\title{The ecology that surrounds us}
+\subtitle{Growing and sustaining Konza Prairie as a keystone feature in a working landscape}
+\date{}
+
+\author[shortname]{\textbf{Devan Allen McGranahan}   }
+\institute[shortinst]{Candidate for Director of the Konza Prairie Biological Station }
+
+\newcommand\blfootnotetext[1]{%
+	\begingroup
+	\renewcommand\thefootnote{}\footnote{#1}%
+	\addtocounter{footnote}{-1}%
+	\endgroup
+}
+
+
+\begin{document}
+	
+	\maketitle
+	
+		\begin{frame}{A vision for Konza Prairie}
+		\begin{columns}
+			\begin{column}{0.55\textwidth}
+				\begin{itemize}
+					\item Landscape context
+					\item[]
+					\item Fire in grassland ecosystems
+					\item[]
+					\item Outstanding questions about processes
+					\item[]
+					\item International perspectives
+					\item[]
+					\item Inquiry-driven education
+					
+				\end{itemize}
+			\end{column}
+			\begin{column}{0.5\textwidth}  
+				\begin{center}
+					\begin{figure}
+						\includegraphics[width=1\linewidth, 
+						trim={0cm 0cm 0cm 0cm},clip]
+						{TGP}
+					\caption{Knapp \& Seastedt 1986 \emph{BioScience}}
+					\end{figure}
+				\end{center}
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{Research stations and the landscape mosaic}
+	Konza Prairie is a representative feature of the Flint Hills landscape
+		\begin{center}
+			\begin{figure}
+				\includegraphics[width=0.31\columnwidth, 
+				trim={6.5cm 0cm 7cm 0cm},clip]{konza_cov} 
+				\includegraphics[width=0.31\columnwidth, 
+				trim={6.5cm 0cm 7cm 0cm},clip]{cedar_cov} 
+				\includegraphics[width=0.31\columnwidth, 
+				trim={6.5cm 0cm 7cm 0cm},clip]{cera_cov} 
+				\caption{Tan = grassland, Green = woodland, Brown = row crops, Yellow = pasture, Blues = wetlands \& meadows}
+			\end{figure}
+		\end{center}
+	\end{frame}
+	
+		\begin{frame}{Ideas expressed}
+		\begin{center}
+			\begin{figure}
+				\includegraphics[width=1\columnwidth, 
+				trim={5cm 3cm 5cm 2cm},clip]{wordcloud} 
+				
+			\end{figure}
+		\end{center}
+	\end{frame}
+
+	
+\end{document}
