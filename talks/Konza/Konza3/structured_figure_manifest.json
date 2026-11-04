@@ -1,0 +1,167 @@
+[
+  {
+    "slide": 8,
+    "file": "figures/slide_008_middle-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      87,
+      335,
+      230
+    ],
+    "description": "middle-center_chart"
+  },
+  {
+    "slide": 10,
+    "file": "figures/slide_010_bottom-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      91,
+      335,
+      245
+    ],
+    "description": "bottom-center_chart"
+  },
+  {
+    "slide": 15,
+    "file": "figures/slide_015_middle-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      38,
+      335,
+      236
+    ],
+    "description": "middle-center_chart"
+  },
+  {
+    "slide": 16,
+    "file": "figures/slide_016_middle-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      35,
+      335,
+      227
+    ],
+    "description": "middle-center_chart"
+  },
+  {
+    "slide": 19,
+    "file": "figures/slide_019_bottom-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      100,
+      335,
+      232
+    ],
+    "description": "bottom-center_chart"
+  },
+  {
+    "slide": 21,
+    "file": "figures/slide_021_middle-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      92,
+      335,
+      225
+    ],
+    "description": "middle-center_chart"
+  },
+  {
+    "slide": 22,
+    "file": "figures/slide_022_middle-right_chart.png",
+    "source_bbox_bp": [
+      176,
+      78,
+      330,
+      187
+    ],
+    "description": "middle-right_chart"
+  },
+  {
+    "slide": 27,
+    "file": "figures/slide_027_middle-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      50,
+      335,
+      231
+    ],
+    "description": "middle-center_chart"
+  },
+  {
+    "slide": 28,
+    "file": "figures/slide_028_middle-left_chart.png",
+    "source_bbox_bp": [
+      20,
+      49,
+      216,
+      229
+    ],
+    "description": "middle-left_chart"
+  },
+  {
+    "slide": 30,
+    "file": "figures/slide_030_bottom-center_chart.png",
+    "source_bbox_bp": [
+      28,
+      85,
+      335,
+      257
+    ],
+    "description": "bottom-center_chart"
+  },
+  {
+    "slide": 31,
+    "file": "figures/slide_031_bottom-right_chart.png",
+    "source_bbox_bp": [
+      216,
+      121,
+      347,
+      235
+    ],
+    "description": "bottom-right_chart"
+  },
+  {
+    "slide": 35,
+    "file": "figures/slide_035_bottom-center_maps.png",
+    "source_bbox_bp": [
+      21,
+      96,
+      351,
+      250
+    ],
+    "description": "bottom-center_maps"
+  },
+  {
+    "slide": 40,
+    "file": "figures/slide_040_bottom-center_fire-environment-diagram.png",
+    "source_bbox_bp": [
+      28,
+      83,
+      335,
+      256
+    ],
+    "description": "bottom-center_fire-environment-diagram"
+  },
+  {
+    "slide": 43,
+    "file": "figures/slide_043_middle-left_effects-diagram.png",
+    "source_bbox_bp": [
+      39,
+      66,
+      145,
+      260
+    ],
+    "description": "middle-left_effects-diagram"
+  },
+  {
+    "slide": 44,
+    "file": "figures/slide_044_bottom-left_fire-regime-diagram.png",
+    "source_bbox_bp": [
+      8,
+      115,
+      252,
+      246
+    ],
+    "description": "bottom-left_fire-regime-diagram"
+  }
+]

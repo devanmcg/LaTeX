@@ -1,0 +1,781 @@
+\documentclass[10pt]{beamer}
+
+\usetheme[progressbar=none]{metropolis}
+\usepackage{appendixnumberbeamer}
+\usepackage{FiraSans}
+\usepackage{graphicx}
+%\graphicspath{{../../figures/}} 
+\usepackage{mathabx}
+\usepackage{booktabs}
+\usepackage[scale=2]{ccicons}
+\usepackage{adjustbox}
+\usepackage{soul}
+\usepackage[autostyle=false, style=english]{csquotes}
+\MakeOuterQuote{"}
+
+\usepackage{caption}
+\captionsetup[figure]{	labelformat=empty, 
+	font=scriptsize,
+	labelfont=scriptsize, 
+	justification=raggedleft}
+\usepackage{pdfpages}
+
+\usepackage{pgfplots}
+\usepgfplotslibrary{dateplot}
+%\setbeamertemplate{page number in head/foot}{}
+\setbeamertemplate{footline}{}
+%\pagenumbering{gobble}
+
+\usepackage{xspace}
+\newcommand{\themename}{\textbf{\textsc{metropolis}}\xspace}
+
+% From chatGPT
+\definecolor{ink}{HTML}{23373B}
+\definecolor{accent}{HTML}{E1812C}
+
+\title{From landscapes... to leaves... \emph{and lower}}
+\subtitle{Scaling down to address the ``why'' in grassland responses to disturbance}
+\date{}
+
+\author[shortname]{\textbf{Devan Allen McGranahan}   }
+\institute[shortinst]{Candidate for Director of the Konza Prairie Biological Station }
+
+\newcommand\blfootnotetext[1]{%
+	\begingroup
+	\renewcommand\thefootnote{}\footnote{#1}%
+	\addtocounter{footnote}{-1}%
+	\endgroup
+}
+
+
+\begin{document}
+	
+	\maketitle
+
+% ==================== SLIDE 002 ====================
+\begin{frame}{Briefing}
+	\begin{columns}
+		\begin{column}{0.55\textwidth}
+			\begin{itemize}
+				\item Personal introduction
+				\item[]
+				\item Fire in grassland ecosystems
+				\item[]
+				\item Outstanding questions about processes
+				\item[]
+				\item International perspectives
+				\item[]
+				\item Inquiry-driven education
+				
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}  
+			\begin{center}
+				\begin{figure}
+\centering
+\includegraphics[width=\linewidth,height=.75\textheight,keepaspectratio]{images/slide_002_middle-right_image_01_display.png}
+				\end{figure}
+\end{center}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 003 ====================
+\begin{frame}[t]{From prairie parcels to rangeland landscapes}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.6\textwidth}
+\begin{itemize}
+\item Iowa
+\begin{itemize}
+\item Grew up on family farm (cow-calf operation)
+\item Biology degree (Prairie restoration)
+\end{itemize}
+\item Southern Africa
+\begin{itemize}
+\item 1 yr on farms in Namibia \& Zambia
+\item \emph{Sustainable utilisation}--native antelope as revenue
+\end{itemize}
+\item Back to Iowa
+\begin{itemize}
+\item Sustainable agriculture \& ecology
+\item Fire, grazing, and prairie pastures
+\end{itemize}
+\end{itemize}
+\end{column}
+\begin{column}{0.4\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.38\textheight,keepaspectratio]{images/slide_003_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.25\textheight,keepaspectratio]{images/slide_003_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 004 ====================
+\begin{frame}[t]{Fire in the grassland ecosystem}
+\small
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.80\textheight,keepaspectratio]{images/slide_004_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 005 ====================
+\section{Landscape-scale patterns} 
+
+% ==================== SLIDE 006 ====================
+\begin{frame}[t]{Patchy fires increase structural heterogeneity...}
+\small
+Benefits for grassland biodiversity attributable to spatially-heterogeneous structure following patchy fires have been extensively documented.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.65\textheight,keepaspectratio]{images/slide_006_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 007 ====================
+\begin{frame}[t]{...spatial heterogeneity reduces temporal variability...}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.43\textwidth}
+\begin{itemize}
+\item Evidence for diversity-stability at a landscape scale
+\item Landscapes with patchy vegetation structure had less year-to-year variability in aboveground plant biomass
+\item Higher \textcolor{accent}{predictability} of open ecosystems
+\end{itemize}
+\end{column}
+\begin{column}{0.55\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.71\textheight,keepaspectratio]{images/slide_007_middle-right_image_01_display.png}
+\end{figure}\par\smallskip{\tiny McGranahan et al. 2016 \emph{Ecology}\par}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 008 ====================
+\begin{frame}[t]{... but beware of fragmentation}
+\small
+Tallgrass prairie heterogeneity in the Flint Hills region appears maximal at moderate patchiness, 3--4 yr fire return intervals.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/slide_008_middle-center_chart.png}
+\end{figure}\par\smallskip{\tiny McGranahan et al. 2018 \emph{Ecol \& Evol}\par}
+\end{frame}
+
+% ==================== SLIDE 009 ====================
+\begin{frame}[t]{Grazers select for burned areas}
+\small
+\textcolor{accent}{Pyric herbivory}---The interaction of fire and grazing as herbivores select for recently-burned areas.\par\smallskip Observed with native and domestic ungulates worldwide.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{images/slide_009_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 010 ====================
+\begin{frame}[t]{Cattle select for burned areas}
+\footnotesize
+\begin{itemize}
+\item Values $>1$ indicate preference
+\item Note late-season use of previously-burned patch
+\item Similar trends for sheep (Spiess et al. 2024 \emph{JEM})
+\end{itemize}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.54\textheight,keepaspectratio]{figures/slide_010_bottom-center_chart.png}
+\end{figure}\par\smallskip{\tiny Wanchuk et al. 2024 \emph{Ag Ecosystems Environment}\par}
+\end{frame}
+
+% ==================== SLIDE 011 ====================
+\begin{frame}[t]{Basics of patch-burn grazing}
+\small
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.55\textwidth}
+Patch-burn grazing 1.0:\par\begin{itemize}
+\item Focus on wildlife, habitat diversity
+\item Use fire to control woody invaders
+\item Consider livestock production insofar as patch burning doesn\textquotesingle t \textcolor{accent}{reduce} gains
+\end{itemize}
+\end{column}
+\begin{column}{0.43\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/slide_011_middle-right_image_01_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 012 ====================
+\begin{frame}[t]{Ranches as agro-ecological systems}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.61\textwidth}
+Restoring \textcolor{accent}{pattern} and \textcolor{accent}{process} to working rangeland\par\begin{itemize}
+\item Patch burning prairie pastures
+\begin{itemize}
+\item PBG 1.0: Biodiversity conservation
+\item PBG 2.0: Livestock production
+\end{itemize}
+\item Potential benefits of Rx fire to livestock production
+\begin{itemize}
+\item Better forage quality
+\item Better livestock performance
+\item Nutrient cycling
+\end{itemize}
+\end{itemize}
+\end{column}
+\begin{column}{0.37\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_012_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_012_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 013 ====================
+\begin{frame}[t]{Research with a focus on livestock}
+\small
+Might Rx fire have direct benefits for livestock production in the Northern Plains?\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.70\textheight,keepaspectratio]{images/slide_013_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 014 ====================
+\begin{frame}[t]{Burned areas have better nutrient value}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.56\textwidth}
+\begin{itemize}
+\item Regrowth in recently burned areas characterized by:
+\begin{itemize}
+\item Elevated N in plant tissue (protein)
+\item Lower lignin, fiber
+\item Low stature
+\end{itemize}
+\item Main mechanisms:
+\begin{itemize}
+\item Combustion removes carry-over standing crop
+\item New growth dominated by succulent leaves, at least until stems develop
+\end{itemize}
+\end{itemize}
+\end{column}
+\begin{column}{0.42\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.73\textheight,keepaspectratio]{images/slide_014_middle-right_image_01_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 015 ====================
+\begin{frame}[t]{Burned areas have better nutritive value}
+\small
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.75\textheight,keepaspectratio]{figures/slide_015_middle-center_chart.png}
+\end{figure}\par\smallskip{\tiny Wanchuk et al. 2024 \emph{Ag Ecosystems Environment}\par}
+\end{frame}
+
+% ==================== SLIDE 016 ====================
+\begin{frame}[t]{Burned areas more likely to meet nutritional requirements}
+\small
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.75\textheight,keepaspectratio]{figures/slide_016_middle-center_chart.png}
+\end{figure}\par\smallskip{\tiny Wanchuk et al. 2024 \emph{Ag Ecosystems Environment}\par}
+\end{frame}
+
+% ==================== SLIDE 017 ====================
+\section{Going underground}
+
+% ==================== SLIDE 018 ====================
+\begin{frame}[t]{Fire and the nitrogen cycle}
+\small
+Studies worldwide confirm: Mineral N increases after fire.\par These are plant-available nutrients.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.65\textheight,keepaspectratio]{images/slide_018_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 019 ====================
+\begin{frame}[t]{Fire increases plant-available nitrogen}
+\footnotesize
+Short- \& medium-term patterns consistent with expectations:\par\begin{itemize}
+\item Ammonium immediately spikes, then declines
+\item Nitrate drops and rebounds ahead of growing season
+\end{itemize}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.51\textheight,keepaspectratio]{figures/slide_019_bottom-center_chart.png}
+\end{figure}\par\smallskip{\tiny McGranahan et al. 2022 \emph{Geoderma}\par}
+\end{frame}
+
+% ==================== SLIDE 020 ====================
+\begin{frame}[t]{Fire and soil microbes}
+\small
+Fungi abundance often nosedives after fire.\par But a suite of \textcolor{accent}{pyrophilic bacteria} quickly recolonize.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.65\textheight,keepaspectratio]{images/slide_020_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 021 ====================
+\begin{frame}[t]{Soil microbes resilient to fire}
+\small
+\textcolor{accent}{Short-term responses}\par Immediate declines followed by return to pre-fire levels within 1 week\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.58\textheight,keepaspectratio]{figures/slide_021_middle-center_chart.png}
+\end{figure}\par\smallskip{\tiny McGranahan et al. 2022 \emph{Geoderma}\par}
+\end{frame}
+
+% ==================== SLIDE 022 ====================
+\begin{frame}[t]{Heating limited to soil surface}
+\footnotesize
+Despite wide variability in heat at soil surface, a soil heating model shows high temps limited to \textcolor{accent}{top 1--2 cm}.\par\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.35\textheight,keepaspectratio]{images/slide_022_middle-left_image_01_display.png}
+\end{figure}
+\end{column}
+\begin{column}{0.50\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.35\textheight,keepaspectratio]{figures/slide_022_middle-right_chart.png}
+\end{figure}
+\end{column}
+\end{columns}\par\smallskip{\tiny McGranahan et al. 2022 \emph{Geoderma}\par}\begin{itemize}
+\item Soil is an effective insulator
+\item Grassy fuelbeds don\textquotesingle t support long residence time
+\end{itemize}
+\end{frame}
+
+% ==================== SLIDE 023 ====================
+\begin{frame}[t]{Long-term: Fire increases total soil C \& N}
+\small
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.43\textwidth}
+\begin{itemize}
+\item Former crop fields (CRP) seeded to perennial grasses in 1980s
+\item ``Not yet burned had been grazed for several years
+\item Fire boosts nutrient cycling
+\end{itemize}
+\end{column}
+\begin{column}{0.55\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.61\textheight,keepaspectratio]{images/slide_023_middle-right_image_01_display.png}
+\end{figure}\par\smallskip{\tiny Spiess et al. 2026 \emph{Ecosphere}\par}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 024 ====================
+\begin{frame}[t]{Long term: Fire increases soil microbial abundance}
+\small
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.43\textwidth}
+\begin{itemize}
+\item Abundance increases with time-since-fire
+\item No effect on composition (relative abundance)
+\item \textcolor{accent}{Fire wakes up dormant soil ecology}
+\end{itemize}
+\end{column}
+\begin{column}{0.55\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio]{images/slide_024_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.30\textheight,keepaspectratio]{images/slide_024_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 025 ====================
+\begin{frame}[t]{Directions for ongoing and future research}
+\footnotesize
+Impacts of \textcolor{accent}{heating} on and in the soil environment:\par\begin{itemize}
+\item Severity of Rx burns vs. wildfires
+\item Non-linear soil heating impacts
+\item Does plant physiology respond to fire?
+\end{itemize}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.48\textheight,keepaspectratio]{images/slide_025_bottom-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 026 ====================
+\begin{frame}[t]{Building familiarity with fire in rangeland}
+\small
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{images/slide_026_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 027 ====================
+\begin{frame}[t]{Higher nutritive value within wildfire area}
+\small
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{figures/slide_027_middle-center_chart.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 028 ====================
+\begin{frame}[t]{Burned areas provided forage in season after fire}
+\small
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.59\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.67\textheight,keepaspectratio]{figures/slide_028_middle-left_chart.png}
+\end{figure}
+\end{column}
+\begin{column}{0.39\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_028_top-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_028_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 029 ====================
+\begin{frame}[t]{Rx fire vs. wildfire: No difference in severity}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{itemize}
+\item Burn severity measured with remotely-sensed imagery (differenced Normalized Burn Ratio)
+\item Severity in wildfires, Rx burns equally low
+\begin{itemize}
+\item Relatively low, fine fuels
+\item Fast-moving, low heat retention
+\end{itemize}
+\item Research from Rx burns = applicable to wildfires
+\end{itemize}
+\end{column}
+\begin{column}{0.50\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.39\textheight,keepaspectratio]{images/slide_029_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.25\textheight,keepaspectratio]{images/slide_029_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 030 ====================
+\begin{frame}[t]{Example of non-linear heating impacts?}
+\footnotesize
+Magnitude of (some) soil responses appeared to scale with burn severity after a wildfire in eastern Montana.\par Potentially confounded by productivity factors.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/slide_030_bottom-center_chart.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 031 ====================
+\begin{frame}[t]{Why does fire seem to boost photosynthesis?}
+\footnotesize
+Potential hypotheses include:\par\begin{itemize}
+\item Related to more plant-available nutrients?
+\item Interactions with fire-boosted soil microbes?
+\item Greater soil moisture following litter removal?
+\end{itemize}\begin{columns}[T,onlytextwidth]
+\begin{column}{0.54\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{images/slide_031_middle-left_image_01_display.png}
+\end{figure}\par\smallskip{\tiny \emph{Hesperostipa comata} after spring Rx burn\par}
+\end{column}
+\begin{column}{0.44\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.37\textheight,keepaspectratio]{figures/slide_031_bottom-right_chart.png}
+\end{figure}\par\smallskip{\tiny \emph{Pascopyron smithii} in June after fall wildfire\par}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 032 ====================
+\section{Looking beyond the Great Plains}
+
+% ==================== SLIDE 033 ====================
+\begin{frame}[t]{International engagement}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.57\textwidth}
+Continued involvement in South Africa\textquotesingle s range community:\par\begin{itemize}
+\item Faculty Fulbright Scholar (2013--2014)
+\item Plenary to Grassland Society of Southern Africa (2024)
+\item Invited contributor to GSSA 60\textsuperscript{th} retrospective (2025)
+\item Associate Editor for grazing systems special issue (2026)
+\end{itemize}
+\end{column}
+\begin{column}{0.41\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_033_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_033_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 034 ====================
+\begin{frame}[t]{Fescue, fungus, and fire}
+\scriptsize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.57\textwidth}
+\begin{itemize}
+\item \textcolor{accent}{Epichloae endophytes} can confer advantages like drought tolerance onto hosts, including most \emph{Festuca} species worldwide.
+\item I published first description of Epichloae endophyte in native \emph{Festuca} in sub-Saharan Africa\textsuperscript{a}
+\item Endophytes could shape responses to global change, exacerbate impact on fire regimes
+\end{itemize}\medskip\textcolor{accent}{Example of broad ecological background \& international biogeography informing grassland ecology}\par\par\smallskip{\tiny \textsuperscript{a}McGranahan et al. 2015 \emph{Plant Biology}\par}
+\end{column}
+\begin{column}{0.41\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.24\textheight,keepaspectratio]{images/slide_034_top-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{images/slide_034_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 035 ====================
+\begin{frame}[t]{Endophyte-infected tall fescue: Pan-American invader}
+\footnotesize
+Similarities in \textcolor{accent}{tall fescue range expansion} into more arid areas in US and Argentina. Possibly \emph{endophyte-enabled} with implications for fire regimes.\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.61\textheight,keepaspectratio]{figures/slide_035_bottom-center_maps.png}
+\end{figure}
+\end{frame}
+
+% ==================== SLIDE 036 ====================
+\begin{frame}[t]{Biogeographic patterns of native \emph{Festuca}}
+\footnotesize
+\begin{itemize}
+\item How will C$_3$ and C$_4$ species interact under environmental change? \emph{Potential for compositional, then functional, shifts}
+\item Are there phylogenetic patterns, traits related to response? \emph{Identifying mechanisms helps prevent ``historical ecology. increases predictive power, and enhances adaptive management}
+\item Considering native \emph{Festuca} spp. in South Africa, Argentina, North America??
+\end{itemize}\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.31\textheight,keepaspectratio]{images/slide_036_bottom-left_image_01_display.png}
+\end{figure}
+\end{column}
+\begin{column}{0.50\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.31\textheight,keepaspectratio]{images/slide_036_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 037 ====================
+\section{Other contributions to ecology \& education}
+
+% ==================== SLIDE 038 ====================
+\begin{frame}[t]{Open-source hardware, software applications}
+\footnotesize
+DIY GPS dataloggers to track livestock\par\begin{itemize}
+\item I designed, built, and programmed Arduino-based collars to track sheep \& cattle across grazing systems
+\item Low-cost: \$125/unit vs. \$1,000+ for commercial systems
+\item 12-unit pilot program was successful\textsuperscript{1}, expanded to nearly 60 units on 22 pastures
+\end{itemize}\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.35\textheight,keepaspectratio]{images/slide_038_bottom-left_image_01_display.png}
+\end{figure}
+\end{column}
+\begin{column}{0.50\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.35\textheight,keepaspectratio]{images/slide_038_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}\par\smallskip{\tiny \textsuperscript{1}McGranahan et al. 2018b \emph{Ecology \& Evolution}\par}
+\end{frame}
+
+% ==================== SLIDE 039 ====================
+\begin{frame}[t]{DIYfirescience: Affordable spatial replication}
+\footnotesize
+DIY/open-source hardware (e.g., \textcolor{accent}{Arduino} microcontroller):\par\begin{columns}[T,onlytextwidth]
+\begin{column}{0.52\textwidth}
+\begin{itemize}
+\item Cheap, small equipment
+\item Custom programming via C++
+\item Extendable, customizable components
+\item Easy interface with software like R
+\end{itemize}\medskip\textcolor{accent}{This system reads and logs multiple K-type thermocouples, collecting 3-D temperature data from multiple heights as well as rate of spread}\par
+\end{column}
+\begin{column}{0.46\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{images/slide_039_middle-right_image_01_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 040 ====================
+\begin{frame}[t]{Wildland fire science literacy}
+\footnotesize
+\emph{the capacity for wildland fire professionals to understand and communicate fundamentals of fuel and fire behavior within the socio-ecological elements of the fire regime.}\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/slide_040_bottom-center_fire-environment-diagram.png}
+\end{figure}\par\smallskip{\tiny McGranahan \& Wonkka 2018 \emph{Fire}\par}
+\end{frame}
+
+% ==================== SLIDE 041 ====================
+\begin{frame}[t]{Mismatches in education and experience}
+\footnotesize
+\begin{itemize}
+\item \textbf{Practitioners} focused on \emph{acres of black}, not objectives
+\item \textbf{Researchers} stuck in \emph{Burned/Not burned} dualities
+\item \textbf{Managers} struggling to explain responses in terms of variability in the fire environment
+\item \textbf{Educators} without practical experience...\par ... beget \textbf{graduates} without practical experience, either
+\end{itemize}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.30\textheight,keepaspectratio]{images/slide_041_bottom-center_image_01_display.png}
+\end{figure}\par\smallskip{\tiny McGranahan et al. 2022 \emph{Fire}\par}
+\end{frame}
+
+% ==================== SLIDE 042 ====================
+\begin{frame}[t]{Hands-on Fire Science Workshop \emph{aka} \#NerdTREX}
+\scriptsize
+Annual spring event at TNC Dunn Ranch Prairie (northern Missouri)\par\begin{columns}[T,onlytextwidth]
+\begin{column}{0.60\textwidth}
+\begin{itemize}
+\item Wildland fire science
+\begin{itemize}
+\item Fuels
+\begin{itemize}
+\item Live/dead proportion
+\item Fuel load, moisture
+\end{itemize}
+\item Fire weather\par\emph{Belt weather kit, Kestrels}
+\item Fire behavior\par\emph{DIY thermocouple dataloggers for flame \& soil temp, ROS}
+\end{itemize}
+\item Rx fire operations
+\begin{itemize}
+\item Ignitions
+\item Hand tools
+\item Water: Pumps \& vehicles
+\end{itemize}
+\end{itemize}
+\end{column}
+\begin{column}{0.38\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.28\textheight,keepaspectratio]{images/slide_042_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.28\textheight,keepaspectratio]{images/slide_042_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 043 ====================
+\begin{frame}[t]{Developing fire science literacy}
+\footnotesize
+Critique: Conventional fire ecology curricula focus on \textcolor{accent}{fire effects}\par\begin{columns}[T,onlytextwidth]
+\begin{column}{0.39\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.68\textheight,keepaspectratio]{figures/slide_043_middle-left_effects-diagram.png}
+\end{figure}
+\end{column}
+\begin{column}{0.59\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.52\textheight,keepaspectratio]{images/slide_043_middle-right_image_01_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 044 ====================
+\begin{frame}[t]{Developing fire science literacy}
+\footnotesize
+Solutions:\par\begin{itemize}
+\item Take \textcolor{accent}{social-ecological systems} perspective
+\item Emphasize complete \textcolor{accent}{fire regime} framework
+\item Build skills in \textcolor{accent}{robust wildland fire science}
+\end{itemize}\begin{columns}[T,onlytextwidth]
+\begin{column}{0.73\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{figures/slide_044_bottom-left_fire-regime-diagram.png}
+\end{figure}
+\end{column}
+\begin{column}{0.25\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{images/slide_044_middle-right_image_01_display.png}
+\end{figure}\par\smallskip{\tiny 2021 textbook\par}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 045 ====================
+\begin{frame}[t]{Engaging students in research}
+\footnotesize
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.52\textwidth}
+\begin{itemize}
+\item 4 publications with undergraduate authors
+\item Entry-level coursework in R
+\item Research as curriculum:\par Example from Sewanee Farm
+\begin{itemize}
+\item Labs collected data for stocking rate
+\item Summer interns monitored forage quality
+\item University-raised beef in the dining hall
+\end{itemize}
+\end{itemize}
+\end{column}
+\begin{column}{0.46\textwidth}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.32\textheight,keepaspectratio]{images/slide_045_middle-right_image_01_display.png}
+\end{figure}\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.30\textheight,keepaspectratio]{images/slide_045_bottom-right_image_02_display.png}
+\end{figure}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==================== SLIDE 046 ====================
+\begin{frame}[t]{Thank you!}
+\small
+Any questions before you all run away?\par\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.71\textheight,keepaspectratio]{images/slide_046_middle-center_image_01_display.png}
+\end{figure}
+\end{frame}
+\end{document}
