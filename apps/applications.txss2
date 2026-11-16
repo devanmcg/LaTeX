@@ -1,0 +1,96 @@
+{
+    "InternalPDFViewer": {
+        "Embedded": true,
+        "File": "U Colorado/leadership.pdf"
+    },
+    "Session": {
+        "Bookmarks": [
+        ],
+        "CurrentFile": "U Colorado/leadership.tex",
+        "FileVersion": 1,
+        "Files": [
+            {
+                "Col": 192,
+                "EditorGroup": 0,
+                "FileName": "U Colorado/coverletter.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 14
+            },
+            {
+                "Col": 151,
+                "EditorGroup": 0,
+                "FileName": "U Colorado/teaching.tex",
+                "FirstLine": 113,
+                "FoldedLines": "",
+                "Line": 121
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "U Colorado/research.tex",
+                "FirstLine": 129,
+                "FoldedLines": "",
+                "Line": 154
+            },
+            {
+                "Col": 133,
+                "EditorGroup": 0,
+                "FileName": "U Colorado/leadership.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 52
+            },
+            {
+                "Col": 23,
+                "EditorGroup": 0,
+                "FileName": "../References.tex",
+                "FirstLine": 10,
+                "FoldedLines": "",
+                "Line": 15
+            },
+            {
+                "Col": 58,
+                "EditorGroup": 1,
+                "FileName": "../SetupOptions.tex",
+                "FirstLine": 3,
+                "FoldedLines": "",
+                "Line": 24
+            },
+            {
+                "Col": 42,
+                "EditorGroup": 1,
+                "FileName": "U Colorado/details.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 10
+            },
+            {
+                "Col": 12,
+                "EditorGroup": 1,
+                "FileName": "U Colorado/LetterSetup.tex",
+                "FirstLine": 28,
+                "FoldedLines": "",
+                "Line": 55
+            },
+            {
+                "Col": 19,
+                "EditorGroup": 1,
+                "FileName": "TT/TxTech_RM_research_tufte.tex",
+                "FirstLine": 65,
+                "FoldedLines": "",
+                "Line": 67
+            },
+            {
+                "Col": 71,
+                "EditorGroup": 1,
+                "FileName": "Konza/vision.tex",
+                "FirstLine": 67,
+                "FoldedLines": "",
+                "Line": 94
+            }
+        ],
+        "MasterFile": "",
+        "VerticalSplit": false
+    }
+}
