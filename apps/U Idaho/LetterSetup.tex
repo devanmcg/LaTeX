@@ -1,0 +1,71 @@
+\usepackage{pdfpages} 
+\usepackage{pifont}
+\usepackage{amssymb}
+\usepackage{enumitem}
+%\usepackage[svgnames]{xcolor} 
+\definecolor{BisonGreen}{RGB}{0,102,51}
+\definecolor{BisonYellow}{RGB}{255,204,0}
+
+\usepackage[colorlinks=true,
+allcolors=BisonGreen, 
+bookmarks=false]
+{hyperref}
+
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault} 
+\usepackage[T1]{fontenc}
+\usepackage[autostyle=false, style=english]{csquotes}
+\MakeOuterQuote{"}
+
+\usepackage[fromalign=right,
+fromlogo=on, 
+foldmarks=off,  
+fromrule=afteraddress,
+subject=beforeopening,  % Placement of subject
+firstfoot=on]
+{scrletter}
+
+\setkomavar{fromname}{\color{BisonGreen}\textbf{Devan Allen McGranahan PhD}} % your name
+\setkomavar{fromaddress}{
+						304 S 3\textsuperscript{rd} St.  \\
+						Miles City, MT 59301 \\ 
+						\href{mailto:devan.mcgranahan@gmail.com}{devan.mcgranahan@gmail.com}} 
+\setkomavar{backaddress}{}
+\setkomavar{signature}{Sincerely, \\
+				{\includegraphics[width=5cm]{../../signature}} \\ 
+				Devan Allen McGranahan  }
+
+\makeatletter
+\@setplength{sigbeforevskip}{-1em}
+\makeatother
+
+\makeatletter
+\@setplength{backaddrheight}{-1in}
+\makeatother
+
+\raggedright
+\makeatletter
+\setlength{\@tempskipa}{-1cm}%
+\@addtoplength{toaddrheight}{\@tempskipa}
+\makeatother
+
+\makeatletter
+\@setplength{refvpos}{7cm}
+\makeatother
+
+\areaset{5.8in}{9.75in}
+
+\renewcommand{\raggedsignature}{\raggedright} % make the signature ragged right
+%\setkomavar{fromlogo}{{\includegraphics[width=0.5\textwidth]
+%	{../logo} }}
+
+
+% Footer 
+
+\newenvironment{titlemize}[1]{%
+  \paragraph{#1}
+  \begin{itemize}}
+  {\end{itemize}}
+
+
+

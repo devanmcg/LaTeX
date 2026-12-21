@@ -1,0 +1,119 @@
+\documentclass[11pt,letterpaper]{article}
+
+% Use the applicant's existing resume styling when present. The fallback
+% maintains the original clean article layout without external dependencies.
+\newif\ifsharedresume
+\IfFileExists{../../resumes/TeXstras.tex}{\sharedresumetrue}{\sharedresumefalse}
+\ifsharedresume
+  \input{../../resumes/TeXstras}
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+  \usepackage[letterpaper,margin=0.7in]{geometry}
+  \usepackage{tabularx,ragged2e,array,enumitem}
+  \usepackage[hidelinks]{hyperref}
+  \usepackage{titlesec}
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{2pt}
+  \setlist[itemize]{leftmargin=1.15em,itemsep=1.5pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+  \titlespacing*{\section}{0pt}{8pt}{3pt}
+  \titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
+  \newcommand{\contactsep}{\enspace\textbar\enspace}
+  \newcommand{\role}[2]{\par\noindent\textbf{#1}\hfill\mbox{#2}\par\nobreak}
+  \newenvironment{education}{\begin{itemize}[label={},leftmargin=0pt]}{\end{itemize}}
+  \newcommand{\EdItem}{\item}
+  \newcommand{\degree}[3]{\textbf{#1}, #2\hfill #3}
+  \newenvironment{awards}{\begin{itemize}[label={},leftmargin=0pt]}{\end{itemize}}
+  \newcommand{\AwItem}{\item}
+  \newcommand{\award}[3]{#1\if\relax\detokenize{#2}\relax\else, #2\fi\hfill #3}
+  \pagestyle{empty}
+\fi
+
+\begin{document}
+
+\begin{center}
+{\LARGE\textsc{Devan Allen McGranahan}, Ph.D.}\\[2pt]
+{\normalsize\bfseries Fire \& Vegetation Science \textbar\ Geospatial Analysis \textbar\ Technical Leadership}\\[3pt]
+{\small Miles City, MT \contactsep 515-708-5148 \contactsep \href{mailto:devan.mcgranahan@gmail.com}{devan.mcgranahan@gmail.com}}
+\end{center}
+
+\section*{Executive Profile}
+\begin{quote}
+\raggedright
+Fire and vegetation ecologist with 15+ years of research experience and 12 years leading multidisciplinary research teams. 
+Expertise in fire behavior and regimes, fuel characteristics, vegetation dynamics, remote sensing, geospatial analysis, and field-based measurement of fire behavior and fire effects. 
+Experienced in directing technical work, managing teams and deliverables, and translating scientific findings into practical recommendations. 
+Contributor to grant awards totaling \$2.7 million; co-author of a wildland fire science textbook and author or co-author of 80+ peer-reviewed publications and book chapters.
+\end{quote}
+
+\section*{Core Competencies}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X@{}}
+Vegetation \& Fire Ecology & Fire Behavior \& Fuels & Fire Regime Analysis \\
+Vegetation Dynamics & Remote Sensing \& GIS & Geospatial Data Analysis \\
+R-based Spatial Workflows & Field-based Validation & Statistical  Modeling \\
+Technical Program Leadership & Scientific Quality Review & Methods Development \\
+Interagency Collaboration & Stakeholder Communication & Technical Documentation
+\end{tabularx}
+
+\raggedright
+
+\section*{Professional Experience}
+\role{Unity Environmental University}{2026--Present}
+\textit{Distance Education Instructor \& Subject Matter Expert}
+
+\role{USDA Agricultural Research Service --- Research Ecologist}{2021--2026}
+\begin{itemize}
+\item Directed multidisciplinary federal research on wildfire, fuels, prescribed fire, vegetation dynamics, and rangeland resilience; supervised permanent and seasonal federal employees.
+\item Designed landscape-scale studies integrating remote sensing, geospatial analysis, and field measurements, including evaluation of imagery against measured fire behavior and burn severity.
+\item Analyzed four decades of fire history in the Western Great Plains to characterize regional fire patterns and inform management.
+\item Managed research priorities, project schedules, budgets, and deliverables across collaborating organizations; communicated findings and recommendations to scientific, agency, and practitioner audiences.
+\end{itemize}
+
+\role{North Dakota State University --- Associate/Assistant Professor}{2014--2021}
+\textit{Range Science}
+\begin{itemize}
+\item Built and led a fire ecology and rangeland research program; directed concurrent projects, supervised graduate researchers and staff, and coordinated interdisciplinary partnerships.
+\item Investigated relationships among vegetation composition, fuel properties, weather, fire behavior, and disturbance-driven vegetation change.
+\item Developed open-source, field-based fire-monitoring methods and evaluated measurement performance against commercial instrumentation.
+\item Developed and taught courses in R, spatial mapping, multivariate analysis, range plant identification, and fire ecology; co-authored \textit{Ecology of Fire-Dependent Ecosystems}.
+\end{itemize}
+
+\role{University of KwaZulu-Natal, South Africa --- Fulbright Scholar}{2013--2014}
+\role{Sewanee: The University of the South --- Mellon Postdoctoral Fellow}{2011--2013}
+
+\newpage
+
+\section*{Selected Technical Contributions}
+\begin{itemize}
+\item \textbf{Remote sensing and product evaluation:} First-authored a 2026 study comparing remotely sensed imagery to measured fire behavior and assessing burn severity across prescribed burns and wildfires (\textit{Fire}, 9(5):200).
+\item \textbf{Regional fire regimes:} Co-authored \textit{Pyrogeography of the Western Great Plains: A 40-year history of fire in semi-arid rangelands} (\textit{Fire}, 2024); studied how weather and fuels influence grassland fire behavior (\textit{Environmental Management}, 2023).
+\item \textbf{Vegetation science and monitoring:} Contributed to US Forest Service vegetation monitoring on the Little Missouri National Grasslands and a USDA-funded national-scale project on invasive plant detection and ecosystem service impacts.
+\item \textbf{Technical workflows and methods:} Develop reproducible R workflows for spatial mapping (\texttt{sf}), data management (\texttt{tidyverse}), analysis, visualization (\texttt{ggplot2}), and R Markdown reporting. Developed and evaluated open-source fire-monitoring technology (\textit{Fire Technology}, 2020; \textit{Rangeland Ecology \& Management}, 2021).
+\item \textbf{Partnerships and scientific communication:} Collaborated with federal and state agencies, universities, and tribal partners, including a cultural burning research project led by the Shakopee Mdewakanton Sioux Community. Delivered invited keynotes, seminars, and fire science exchange webinars.
+\end{itemize}
+
+\section*{Education}
+\begin{education}
+\EdItem \degree{PhD, Ecology \& Evolutionary Biology}{Iowa State University}{2011}
+\EdItem \degree{MSc, Sustainable Agriculture and Animal Ecology}{Iowa State University}{2008}
+\EdItem \degree{BA, Biology}{Grinnell College}{2004}
+\end{education}
+
+\section*{Scientific Leadership \& Professional Service}
+Management Team, Tallgrass Prairie \& Oak Savanna Fire Science Consortium (2020--present); Chair, International Affairs Committee, Society for Range Management (2018--2021); Editorial roles with \textit{Ecological Applications}, \textit{Plant Ecology}, \textit{African Journal of Range \& Forage Science}, and \textit{Rangelands}; 132+ manuscript reviews across 54+ journals; NSF and USDA review panel service.
+
+\section*{NWCG Qualifications}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}X@{}}
+Firefighter Type 1 (FFT1) & Fire Effects Monitor (FEMO) & Resource Advisor \\
+Faller A (FAL-A) & Firing Boss (Trainee) &
+\end{tabularx}
+Selected coursework: S-290 (Intermediate Wildland Fire Behavior), S-390 and S-490 (fire behavior calculations), S-495 (Geospatial Fire Analysis, web component).
+
+\section*{Selected Awards}
+\begin{awards}
+\AwItem \award{Early Career Award}{Association for Fire Ecology}{2021}
+\AwItem \award{Outstanding Young Range Professional}{Society for Range Management}{2021}
+\AwItem \award{Fulbright Teaching/Research Fellowship}{}{2013}
+\end{awards}
+
+\end{document}

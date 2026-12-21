@@ -1,0 +1,121 @@
+\documentclass[11pt]{beamer}
+
+\usetheme[progressbar=none]{metropolis}
+\usepackage{appendixnumberbeamer}
+\usepackage{FiraSans}
+\usepackage{graphicx} 
+\usepackage{mathabx}
+\usepackage{booktabs}
+\usepackage[scale=2]{ccicons}
+\usepackage{adjustbox}
+\usepackage{soul}
+\usepackage{caption}
+	\captionsetup[figure]{	labelformat=empty, 
+					font=scriptsize,
+					labelfont=scriptsize, 
+					justification=raggedleft}
+
+\usepackage{pgfplots}
+\usepgfplotslibrary{dateplot}
+%\setbeamertemplate{page number in head/foot}{}
+\setbeamertemplate{footline}{}
+\pagenumbering{gobble}
+
+\usepackage{pdfpages}
+
+\usepackage{xspace}
+\newcommand{\themename}{\textbf{\textsc{metropolis}}\xspace}
+
+\title{How fire and grazing work together in the Northern Great Plains}
+\subtitle{ }
+\date{}
+
+\author[shortname]{\textbf{Devan Allen McGranahan}   }
+\institute[shortinst]{Rangeland Fire Ecologist \\Miles City, MT   }
+		
+\newcommand\blfootnotetext[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}\footnote{#1}%
+  \addtocounter{footnote}{-1}%
+  \endgroup
+}
+
+
+\begin{document}
+
+\maketitle
+
+\includepdf[pages={1-}]{./slides/CusterCountyConservationSlides}
+
+
+%\begin{frame}{Rx fire vs. wildfire: No difference in severity}
+%	\begin{columns}
+%		\begin{column}{0.45\textwidth}
+%			\begin{itemize}
+%				\item Severity in wildfires, Rx burns equally low
+%				\item[]
+%					\begin{itemize}
+%					\item Relatively low, fine fuels
+%					\item[]
+%					\item Fast-moving, low heat retention
+%				\end{itemize}
+%			\item[]
+%				\item Research from Rx burns = applicable to wildfires
+%			\end{itemize}
+%		\end{column}
+%		\begin{column}{0.55\textwidth}  
+%			\begin{center}
+%				\begin{figure}	\includegraphics[width=1\linewidth, 
+%					trim={0cm 0cm 0cm 0cm},clip]{../figures/severity}\\
+%					%\vspace{0.5em}
+%						\includegraphics[width=0.8\linewidth]{../figures/wildfire} 
+%				\end{figure}
+%			\end{center}
+%		\end{column}
+%	\end{columns}
+%\end{frame}
+%
+
+\includepdf[pages={1-}]{./slides/BurnGraze}
+
+\begin{frame}{Barrier Builders and Barrier Busters}
+	\begin{center}
+	\begin{figure}
+	\includegraphics[width=\textwidth]{../figures/BustersBuilders}
+	\caption{Clark et al. 2022 \emph{Land} }
+\end{figure}
+\end{center}
+\end{frame}
+%\begin{frame}{Survey of ranchers around northern National Grasslands }
+%
+%	\begin{columns}
+%		\begin{column}{0.65\textwidth}
+%		Known barriers to Rx fire adoption:
+%			\begin{itemize}
+%				\item Social\textemdash Personal, community
+%				\item Knowledge\textemdash Why? How?
+%				\item Practical\textemdash Equipment, crew...
+%				\item Regulatory\textemdash Restrictions, liability...
+%			\end{itemize}
+%		Livestock on public rangelands		
+%	\begin{itemize}
+%	\item 4 National Grasslands in ND \& SD
+%	\item Cattle producers with home 'base acres' have grazing permits
+%	\item US Forest Service manages the fire
+%\end{itemize}
+%	\centering
+%\alert{If USFS takes on burden, might more ranchers be receptive to Rx fire?}
+%		\end{column}
+%		\begin{column}{0.35\textwidth}  
+%			\begin{center}
+%				\begin{figure}
+%					\includegraphics[width=1\linewidth]{../figures/FocusGroup} \\
+%					\vspace{1em}
+%					\includegraphics[width=1\linewidth]{../figures/calf}  
+%				\end{figure}
+%			\end{center}
+%		\end{column}
+%	\end{columns}
+%\end{frame}
+
+\end{document}
